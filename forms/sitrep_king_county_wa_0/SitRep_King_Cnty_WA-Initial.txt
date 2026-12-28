@@ -1,0 +1,297 @@
+Form: SitRep_King_Cnty_WA-Initial.html,SitRep_King_Cnty_WA-Viewer.html
+
+To:
+Subject: Situation Report King County-<var RepJur>-[<var RepType>]
+	
+Msg:
+Reporting Jurisdiction: <var RepJur>
+Date/Time: <var DateTime>
+Report Type: [<var RepType>]
+
+State Mission #: <var StateNum>
+Operational Period: <var OpPer>
+Incident Type: <var IncType>
+
+Contact Name: <var ConName>
+Phone: <var ConPhone>
+Email: <var ConEmail>
+
+EOC Hours: <var EocHrs>
+EMERGENCY PROCLAMATION: <var EmerProc>
+
+Current Situation:
+<var CurSit>
+
+---------------------------------
+GOVERNMENT/MUTUAL AID REQUESTS  Changes Since Last Report? <var GovChange>
+
+Government Operational? <var GovOp>
+Mutual Aid Requested? <var GovMut>
+By Whom? <var ByWhom>
+To Whom? <var ToWhom>
+---------------------------------
+WEATHER Changes Since Last Report? <var WXC>
+
+Current Situation:
+<var CurWX>
+
+---------------------------------
+COMMUNICATIONS Changes Since Last Report? <var Comm>
+
+Communications Type:
+
+800 Megahertz  Frequency or #: <var Freq1>
+VHF/UHF  Frequency or #: <var Freq2>
+Amateur Radio  Frequency or #: <var Freq3>
+Satellite Phone  Frequency or #: <var Freq4>
+----------------------------------
+MEDIA Changes Since Last Report? <var Media>
+
+PIO Contact:
+
+Media Staging Area: <var PIO1>
+Social Media: <var PIO2>
+Press Release Schedule:
+<var PIO3>
+<var PIO4>
+----------------------------------
+FIRE/MEDICAL Changes Since Last Report? <var Fire>
+
+Current Objectives: <var Fire1>
+Resources Needed: <var Fire2>
+Field Hospital Locations: <var Fire3>
+
+Estimated Casualties:
+
+Injuries: <var Cas1> 
+Location: <var Loc1>
+
+FATALITIES: <var Cas2>
+Location: <var Loc2>
+
+Trapped: <var Cas3>
+Location: <var Loc3>
+
+Missing: <var Cas4>
+Location: <var Loc4>
+
+Comments: 
+<var FireCom>
+--------------------------------
+POLICE Changes Since Last Report? <var Police>
+
+Hazmat Response: <var PD1>
+Current Objectives: <var PD2>
+
+Comments: 
+<var PD3>
+--------------------------------
+PLANNING Changes Since Last Report? <var Plan>
+
+Action: <var Act1>
+Time: <var Time1>
+Call Number: <var Call1>
+
+Action: <var Act2>
+Time: <var Time2>
+Call Number: <var Call2>
+
+Action: <var Act3>
+Time: <var Time3>
+Call Number: <var Call3>
+
+Action: <var Act4>
+Time: <var Time4>
+Call Number: <var Call4>
+--------------------------------
+MASS CARE Changes Since Last Report? <var Mass>
+
+# of Shelters (overnight): <var Shelt1>
+Staff: <var Staff1>
+Occupants: <var Occ1>
+Pets: <var Pets1>
+Generator? <var Gen1>
+Address: <var Add1>
+Capacity: <var Cap1>
+
+# of Shelters (day): <var Shelt2>
+Staff: <var Staff2>
+Occupants: <var Occ2>
+Pets: <var Pets2>
+Generator? <var Gen2>
+Address: <var Add2>
+Capacity: <var Cap2>
+
+CPODS #: <var CPODS>
+Operating Hours: <var Hours>
+Generator? <var Gen3>
+Address: <var Add3>
+Capacity: <var Cap3>
+
+Comments:
+<var MassCom>
+-------------------------------
+MAINTENANCE Changes Since Last Report?  <var Main>
+
+Roads Closed:
+
+<var Road1>
+<var Road2>
+<var Road3>
+<var Road4>
+<var Road5>
+<var Road6>
+<var Road7>
+<var Road8>
+<var Road9>
+
+Debris Collection Points:
+
+<var Deb1>
+<var Deb2>
+<var Deb3>
+<var Deb4>
+<var Deb5>
+<var Deb6>
+
+Comments:
+<var MainCom>
+---------------------------------
+CRITICAL INFRASTRUCTURE Changes Since Last report? <var Infra>
+
+Water:
+
+Outage Estimates: <var WaterOut>
+Potential for Contamination? <var Water>
+Has a Boil Before Use Order Been Issued? <var Boil>
+Has a DO NOT USE Order Benn Issued? <var NoUse>
+
+Services:
+
+Waste Water:
+Outage Estimate: <var Out1>
+Location: <var LocA>
+
+Storm Water:
+Outage Estimate: <var Out2>
+Location: <var LocB>
+
+Solid Waste:
+Outage Estimate: <var Out3>
+Location: <var LocC>
+
+Electricity:
+Outage Estimate: <var Out4>
+Location: <var LocD>
+
+Natural Gas:
+Outage Estimate: <var Out5>
+Location: <var LocE>
+
+Internet:
+Outage Estimate: <var Out6>
+Location: <var LocF>
+
+Is the Fuel Pipeline Compromised? <var Fuel>
+Where? <var Where>
+
+Property Damage Estimates:
+
+Public Buildings:
+# Destroyed: <var Des1>
+# Extensive Damage: <var Ext1>
+Estimated Loss Amounts: <var Loss1>
+
+Single Families:
+# Destroyed: <var Des2>
+# Extensive Damage: <var Ext2>
+Estimated Loss Amounts: <var Loss2>
+
+Multi Family:
+# Destroyed: <var Des3>
+# Extensive Damage: <var Ext3>
+Estimated Loss Amounts: <var Loss3>
+
+Commercial:
+# Destroyed: <var Des4>
+# Extensive Damage: <var Ext4>
+Estimated Loss Amounts: <var Loss4>
+
+Schools:
+# Destroyed: <var Des5>
+# Extensive Damage: <var Ext5>
+Estimated Loss Amounts: <var Loss5>
+
+Day Cares:
+# Destroyed: <var Des6>
+# Extensive Damage: <var Ext6>
+Estimated Loss Amounts: <var Loss6>
+
+Comments:
+<var PropCom>
+----------------------------------
+LOGISTICS/ FINANCE Changes Since Last Report? <var Logs>
+
+Outstanding Resources Requested:
+
+Resource / ID:
+<var ID1>
+Location: <var Log1>
+Date/Time Requested: <var LogT1>
+Cost: <var LogC1>
+
+Resource / ID:
+<var ID2>
+Location: <var Log2>
+Date/Time Requested: <var LogT2>
+Cost: <var LogC2>
+
+Resource / ID:
+<var ID3>
+Location: <var Log3>
+Date/Time Requested: <var LogT3>
+Cost: <var LogC3>
+
+Comments:
+<var LogCom>
+-----------------------------------
+
+Express Sender <var MsgSender>
+
+
+If Forwarding on, send to:
+
+King County Emergency Coordination Center 
+ecc.kc@kingcounty.gov or k7ecc@winlink.org
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                     
+
+
+
+
+
+
+

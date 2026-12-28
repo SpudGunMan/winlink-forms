@@ -1,0 +1,1724 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>ICARES Situation Report </title>
+
+<style type="text/css">
+.pop-up {
+	position:absolute;
+	top:0;
+	left:-500em;
+	visibility: visible;
+}
+.pop-up:target {position:static; left:0;}
+/* The pop-up itself */
+.popBox {
+	background:#ffffff;
+	position:absolute;
+	left:10%;
+	right:10%;
+	top:10%;
+	bottom:10%;
+	z-index:10;
+	border:1px solid #3a3a3a;
+/* CSS3 where available: rounded corners, drop-shadow, and fade in. */
+border-radius:.25rem;
+box-shadow:0 .5rem .5rem rgba(0,0,0,.5);
+	opacity:0;
+	transition: opacity 0.8s ease-out;
+	visibility: visible;
+}
+:target .popBox {position:fixed; opacity:1;}
+/* Light box properties */
+.lightbox {
+display:none;
+text-indent:-200em;
+background-color:rgba(0,0,0,.4);
+width:100%;
+height:100%;
+position:fixed;
+top:0;
+left:0;
+bottom:0;
+right:0;
+z-index:5;
+}
+:target .lightbox {display:block;}
+/* The pop-ups close link, moved via CSS to the top right of the pop-up */
+.close:link,
+.close:visited {
+	position: absolute;
+	top: -0.75em;
+	right: -0.75em;
+	display: block;
+	width: 2em;
+	height: 2em;
+	line-height: 1.8;
+	padding: 0;
+	text-align: center;
+	text-decoration: none;
+	background-color: #000;
+	border: 2px solid #fff;
+	color: #fff;
+	border-radius: 50%;
+box-shadow: 0 0 .5rem .5rem rba(0,0,0,.5);
+	visibility: visible;
+}
+.close:before {content:"X";}
+.close:hover,
+.close:active,
+.close:focus {
+box-shadow: 0 0 .5rem .5rem rba(255,0,0,.5);
+background-color: #c00;
+color: #fff;
+}
+.close span {
+text-indent: -200em;
+display: block;
+}
+/* The pop-up content div will scroll if it has too much content */
+.popScroll {
+	position:absolute;
+	top: 1rem;
+	left: 1rem;
+	right: 1rem;
+	bottom: 1rem;
+	overflow-y: auto;
+	padding-right: 0.5em;
+	visibility: visible;
+}
+.popScroll h2 {margin-top:0}
+.style37 {color: black; font-size: 14px; }
+
+body, td, th {
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+font-weight: inherit;
+}
+.zentriert {
+font-size: 12px;
+font-weight: inherit;
+}
+input, select {
+padding: 1px;
+-moz-border-radius-topleft: 2px;
+-moz-border-radius-topright: 2px;
+-moz-border-radius-bottomright: 2px;
+-moz-border-radius-bottomleft: 2px;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+font-weight: inherit;
+}
+textarea {
+padding: 1px;
+-moz-border-radius-topleft: 2px;
+-moz-border-radius-topright: 2px;
+-moz-border-radius-bottomright: 2px;
+-moz-border-radius-bottomleft: 2px;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+font-weight: inherit;
+}
+.rechtsbuendig {
+font-size: 12px;
+font-weight: inherit;
+}
+input[type=button] {
+border: 1.75px solid #0f88f2;;
+border-radius:.25rem;
+font-size: 14px;
+padding: 2px 2px;
+background-color: white;
+text-decoration: none;
+margin: 2px 2px;
+cursor: pointer;
+}
+input[type=submit] {
+border: 1.75px solid green;
+border-radius:.25rem;
+background-color: white;
+padding: 2px 2px;
+font-size: 14px;
+cursor: pointer;
+}
+input[type=reset] {
+border: 1.75px solid red;
+border-radius:.25rem;
+background-color: white;
+padding: 2px 2px;
+font-size: 14px;
+cursor: pointer;
+}
+input[type=regular] {
+border: 1.75px solid #999999;
+border-radius:.25rem;
+width:40px;
+background-color: white;
+padding: 2px 2px;
+font-size: 12px;
+cursor: pointer;
+}
+.style2 {font-size: 12px}
+.style3 {font-size: 14px}
+.SubmitBtn1 {font-size: 12px;
+font-family: Arial,Helvetica,sans-serif;
+font-weight: inherit;
+}
+.style13 {font-size: 16px}
+.style37 {font-size: 14px}
+.style24 {color: #FF0000}
+.style39 {font-size: 14px; font-family: Arial, Helvetica, sans-serif; }
+.style12 {	color: #FF0000;
+	font-style: italic;
+}
+.style41 {color: black}
+.style43 {font-size: 16px; color: black; }
+.style45 {
+	color: #000000;
+	font-weight: bold;
+	font-size: 14px;
+}
+.style7 {color: #FF0000;
+	font-size: 10px;
+}
+.style7 {font-size: 10px}
+.style8 {font-size: 10px}
+.style46 {font-family: Arial, Helvetica, sans-serif}
+</style>
+
+
+
+<script type="text/javascript">
+	function SetupTitle() {
+var myprompt = '';
+var myttemp = document.getElementById('Title').value;
+var RightNow = prompt("Enter Agency/Group Title",   myprompt);
+if (RightNow.length == 0) { RightNow = myttemp}
+document.getElementById('Title').value = RightNow;
+document.getElementById('SubjectText').innerHTML = RightNow;
+store();
+}
+
+function RestoreTitle() {
+var RightNow = document.getElementById('Title').value;
+//document.getElementById('Title').value = RightNow;
+document.getElementById('SubjectText').innerHTML = RightNow;
+//document.getElementById('loadbtn').value = 'Load '+RightNow+ '  data' ;
+//document.getElementById('savebtn').value = 'Save '+RightNow+ '  data' ;
+store();
+}
+function store(){
+var formatted= document.getElementById("gpsLat");
+localStorage.setItem("SharesLat", formatted.value);
+var formatted= document.getElementById("gpsLon");
+localStorage.setItem("SharesLon", formatted.value);
+var formatted= document.getElementById("City");
+localStorage.setItem("SharesCity", formatted.value);
+var formatted= document.getElementById("MGRS");
+localStorage.setItem("Sharesmgrs", formatted.value);
+var formatted= document.getElementById("Title");
+localStorage.setItem("Title", formatted.value);
+}
+
+function getit() {
+var storedValue = localStorage.getItem("SharesLat");
+//document.getElementById('gpsLat').value = storedValue;
+var storedValue = localStorage.getItem("SharesLon");
+//document.getElementById('gpsLon').value = storedValue;
+var storedValue = localStorage.getItem("SharesCity");
+//document.getElementById('City').value = storedValue;
+var storedValue = localStorage.getItem("Sharesmgrs");
+//document.getElementById('MGRS').value = storedValue;
+var storedValue = localStorage.getItem("Title");
+document.getElementById('Title').value = storedValue;
+RestoreTitle();
+}
+function AutoGrowTextArea(textField) {
+if (textField.clientHeight < textField.scrollHeight) {
+textField.style.height = textField.scrollHeight + "px";
+if (textField.clientHeight < textField.scrollHeight) {
+textField.style.height = (textField.scrollHeight * 2 - textField.clientHeight) + "px";
+}
+}
+}
+function Countthelines(f) { var text1 = f
+var text2 = text1.replace(/\s+$/,"");
+var split2 = text2.split("\n"); var mytotal = split2.length * 17;
+if (mytotal < 150) {
+mytotal = 150;
+}
+var tstr = mytotal.toString();
+return tstr;
+}
+function newfix(f){
+var ThisText = document.getElementById(f).value;
+var makeit = Countthelines(ThisText);
+document.getElementById(f).style.height = makeit+"px"; }
+function Fixarea() {
+newfix("Comments");
+// newfix("reply");
+AutoGrowTextArea(document.getElementById("Comments"));
+// AutoGrowTextArea(document.getElementById("reply"));
+}
+function RWS(text1){
+var text2 = text1.replace(/\s+$/,"");
+return text2.trim();
+}
+// add save load
+
+
+function saveTextAsFile(fileNameToSaveAs, textToWrite) {
+var textToWrite = document.getElementById('parseme').value;
+var fileNameToSaveAs = "Field Situation Data  " + DateforFile()+".txt";
+fileNameToSaveAs = prompt("", fileNameToSaveAs);
+/* Saves a text string as a blob file*/  
+var ie = navigator.userAgent.match(/MSIE\s([\d.]+)/),
+    ie11 = navigator.userAgent.match(/Trident\/7.0/) && navigator.userAgent.match(/rv:11/),
+    ieEDGE = navigator.userAgent.match(/Edge/g),
+    ieVer=(ie ? ie[1] : (ie11 ? 11 : (ieEDGE ? 12 : -1)));
+if (ie && ieVer<10) {
+  console.log("No blobs on IE ver<10");
+  return;
+}
+var textFileAsBlob = new Blob([textToWrite], {
+  type: 'text/plain'
+});
+if (ieVer>-1) {
+  window.navigator.msSaveBlob(textFileAsBlob, fileNameToSaveAs);
+} else {
+  var downloadLink = document.createElement("a");
+  downloadLink.download = fileNameToSaveAs;
+  downloadLink.href = window.URL.createObjectURL(textFileAsBlob);
+  downloadLink.onclick = function(e) { document.body.removeChild(e.target); };
+  downloadLink.style.display = "none";
+  document.body.appendChild(downloadLink);
+  downloadLink.click();
+}
+}
+function destroyClickedElement(event) {
+  document.body.removeChild(event.target);
+}
+function loadFileAsText() {
+  var fileToLoad = document.getElementById("fileToLoad").files[0];
+  var fileReader = new FileReader();
+  fileReader.onload = function(fileLoadedEvent) {
+    var textFromFileLoaded = fileLoadedEvent.target.result;
+    document.getElementById("inputTextToSave").value = textFromFileLoaded;
+  };
+  fileReader.readAsText(fileToLoad, "UTF-8");
+}
+
+function shortmonth(monthnum) {
+var monthname;
+shortmonths = ["JAN", "FEB", "MAR","APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"] ;
+monthname = shortmonths [monthnum];s
+ return monthname;
+		
+}
+function DateTime(TType,TheFld, dopromt) {
+var txt;
+var  myprompt;
+var d = new Date(),
+ thisyear = d.getFullYear();
+ thismonth= d.getMonth();
+ thisday = d.getDate();
+var monname;
+h = (d.getHours()<10?'0':'') + d.getHours()
+m = (d.getMinutes()<10?'0':'') + d.getMinutes()
+s = (d.getSeconds()<10?'0':'') + d.getSeconds();
+var utcstr = d.toUTCString();
+var localt  = d.toLocaleTimeString();
+var isostr = d.toISOString();
+monthname = shortmonth (thismonth);
+thismonth = thismonth + 1;
+switch (TType) {
+    case 'hms'  :
+        myprompt = h + ':' + m + ':' + s;
+		var RightNow = prompt("Time:", myprompt);
+		document.getElementById(TheFld).value = RightNow;
+        break;
+		case 'hm'  :
+        myprompt = h + ':' + m;
+		var RightNow = prompt("Time:", myprompt);
+		document.getElementById(TheFld).value = RightNow;
+        break;
+		case 'm-d-y':     
+			myprompt = thismonth+ '-' + thisday+ '-'+  thisyear;
+			var RightNow = prompt("Date:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+		 case 'm/d/y':     
+			myprompt = thismonth+ '/' + thisday+ '/'+  thisyear;
+			var RightNow = prompt("Date:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		     break;
+		 case 'd mmm y':     
+			myprompt = thisday+ ' ' + monthname+ ' '+  thisyear;
+			var RightNow = prompt("Date:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+		   case 'mmm-d-y':     
+			myprompt = monthname+'-'+thisday+ '-' +  thisyear;
+			var RightNow = prompt("Date:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+        case 'localampm':     
+			var myprompt = localt;
+			var RightNow = prompt("Local time:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+
+		case 'fulldate':     
+			var myprompt = thisyear+ '-'+thismonth+'-'+thisday;
+			var RightNow = prompt("Date:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+		   case 'fulldatetime':     
+			var myprompt = thisyear+'-'+thismonth+ '-'+thisday+' '+h + ':' + m + ':' + s;
+			var RightNow = prompt("Date time:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+		    case 'iso':     
+			var myprompt = isostr;
+			var RightNow = prompt("Date time:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+		   break;
+		   case 'utc':     
+			var myprompt = utcstr;
+			if (dopromt) { document.getElementById(TheFld).value = myprompt; TimeStamp();
+} else {
+			var RightNow = prompt("UTC Date time:", myprompt);
+			document.getElementById(TheFld).value = RightNow;TimeStamp();
+}
+			
+		   break;
+		  
+		   case 'zulu':     
+			var myprompt = isostr;
+			myprompt = isostr.replace("T", "  "); 
+			slen = myprompt.length;
+			myprompt = myprompt.substr(0, slen-5)+'Z';
+			var RightNow = prompt("Date time:", myprompt);
+			document.getElementById(TheFld).value = RightNow;
+			TimeStamp();
+		   break;
+		   case 'autozulu':     
+			var myprompt = isostr;
+			myprompt = isostr.replace("T", "  "); 
+			slen = myprompt.length;
+			myprompt = myprompt.substr(0, slen-5)+'Z';
+			var RightNow = myprompt;
+			document.getElementById('UDTGfld').value = RightNow;
+			TimeStamp();
+		   break;
+		}
+				
+	// if(FocusFld !== null && FocusFld !== '') {document.getElementById(FocusFld).focus()} --/
+	};
+
+function DateforFile(RightNow) {
+var txt;
+var d = new Date(),
+thisyear = d.getFullYear();
+thismonth= d.getMonth();
+thismonth = thismonth+1;
+if (thismonth < 10) { thismonth = "0" + thismonth}
+thisday = d.getDate();
+if (thisday < 10) { thisday = "0" + thisday}
+h = (d.getHours()<10?'0':'') + d.getHours()
+m = (d.getMinutes()<10?'0':'') + d.getMinutes()
+var myprompt = thisyear+ '-'+thismonth+'-'+thisday+' '+h + '_' + m ;
+return myprompt;
+}
+
+function isObject(arg) {
+  return Object.prototype.toString.call(arg)==='[object Object]';
+}
+
+function formDataToObject(elForm) {
+  if (!elForm instanceof Element) return;
+  var fields = elForm.querySelectorAll('input, select, textarea'),
+    o = {};
+  for (var i=0, imax=fields.length; i<imax; ++i) {
+    var field = fields[i],
+      sKey = field.name || field.id;
+    if (field.type==='button' || field.type==='image' || field.type==='submit' || !sKey) continue;
+    switch (field.type) {
+      case 'checkbox':
+        o[sKey] = +field.checked;
+        break;
+      case 'radio':
+        if (o[sKey]===undefined) o[sKey] = '';
+        if (field.checked) o[sKey] = field.value;
+        break;
+      case 'select-multiple':
+        var a = [];
+        for (var j=0, jmax=field.options.length; j<jmax; ++j) {
+          if (field.options[j].selected) a.push(field.options[j].value);
+        }
+        o[sKey] = a;
+        break;
+      default:
+        o[sKey] = field.value;
+    }
+  }
+ document.getElementById('parseme').value = JSON.stringify(o, null, 2);
+}
+
+
+
+function populateForm(o) {
+var themap= document.getElementById('MapFileName').value;
+var theformdata = document.getElementById('FormData').value;
+o = JSON.parse(document.getElementById('parseme').value);
+if (!isObject(o)) return;
+for (var i in o) {
+var el = document.getElementById(i) || document.querySelector('[name=' + i + ']');
+if (el.type==='radio') el = document.querySelectorAll('[name=' + i + ']');
+switch (typeof o[i]) {
+case 'number':
+el.checked = o[i];
+break;
+case 'object':
+if (el.options && o[i] instanceof Array) {
+for (var j=0, jmax=el.options.length; j<jmax; ++j) {
+if (o[i].indexOf(el.options[j].value)>-1) el.options[j].selected = true;
+}
+}
+break;
+default:
+if (el instanceof NodeList) {
+for (var j=0, jmax=el.length; j<jmax; ++j) {
+if (el[j].value===o[i]) el[j].checked = true;
+}
+} else {
+el.value = o[i];
+}
+}
+}
+var thestatus=document.getElementById('k0').value;
+if (thestatus ==='YES') {
+document.getElementById('Critical').style.background = '#fccac7';
+}
+document.getElementById('MapFileName').value= themap;
+document.getElementById('FormData').value = theformdata;
+Fixfields();
+}
+
+
+function SaveData() {
+			formDataToObject(document.getElementById('myform'))
+			saveTextAsFile();
+			//saveTextAsFile();
+
+			}
+
+ function readBlob(opt_startByte, opt_stopByte) {
+    var files = document.getElementById('files').files;
+    if (!files.length) {
+      alert('Please select a file!');
+      return;
+    }
+    var file = files[0];
+    var start = parseInt(opt_startByte) || 0;
+    var stop = parseInt(opt_stopByte) || file.size - 1;
+    var reader = new FileReader();
+    // If we use onloadend, we need to check the readyState.
+    reader.onloadend = function(evt) {
+      if (evt.target.readyState == FileReader.DONE) { // DONE == 2
+        document.getElementById('byte_content').textContent = evt.target.result;
+        document.getElementById('byte_range').textContent = 
+            ['Read bytes: ', start + 1, ' - ', stop + 1,
+             ' of ', file.size, ' byte file'].join('');
+      }
+    };
+    var blob = file.slice(start, stop + 1);
+    reader.readAsBinaryString(blob);
+  }
+  window.onload = function () { 
+ //Check the support for the File API support 
+ if (window.File && window.FileReader && window.FileList && window.Blob) {
+    var fileSelected = document.getElementById('txtfiletoread');
+    fileSelected.addEventListener('change', function (e) { 
+         //Set the extension for the file 
+         var fileExtension = /text.*/; 
+         //Get the file object 
+         var fileTobeRead = fileSelected.files[0];
+        //Check of the extension match 
+         if (fileTobeRead.type.match(fileExtension)) { 
+             //Initialize the FileReader object to read the 2file 
+             var fileReader = new FileReader(); 
+             fileReader.onload = function (e) { 
+                 var fileContents = document.getElementById('filecontents'); 
+				document.getElementById('parseme').value =fileReader.result;
+				populateForm(obj = document.getElementById('parseme').value);
+					 } 
+             fileReader.readAsText(fileTobeRead); 
+         } 
+         else { 
+             alert("Please select text file"); 
+         }
+    }, false);
+} 
+ else { 
+     alert("Files are not supported"); 
+}
+Checkifinbrowser();
+getit();
+copyGPS();
+checkLatLon();
+ DateTime('autozulu','UDTGfld', true);
+TimeStamp();
+}
+
+function GetGPS(){
+var ans = document.getElementById('ExtGPS').value;
+
+if (ans  != '(Not available)'){
+//fill it with defaults
+//alert(ans);
+
+myMGRS=ans;
+var ans = ans.replace(" ", ",");
+ if (ans  != '{GPS_SIGNED_DECIMAL}') {document.getElementById('GPS2').value = ans};
+//now the mrgs
+
+var d= myMGRS.split(' ');
+MGRSString(d[0],d[1]);
+//store();
+//what3words.api.convertTo3wa({lat:51.508344, lng:-0.12549900}, 'en')<br />
+//lat:38.5565, lng:-121.7931  38.5566,-121.7931
+
+var mypram = {lat:+d[0], lng:+d[1]};
+//alert(mypram);
+what3words.api.convertTo3wa(mypram, 'en')
+  .then(function(response) {
+  theword = ("[convertTo3wa]", response);
+  document.getElementById('w3w').value = theword.words
+  
+  //alert(theword.words);
+  });
+} 
+  convertthis();
+}
+
+function parethisdate() {
+var thedatetime=  document.getElementById('UDTGfld').value;
+//d= new Date(Date.parse(thedatetime)).toString();
+var d= new Date(Date.parse(thedatetime));
+
+//alert (Date.parse(thedatetime));
+//d =parseDate(thedatetime);
+utcstr = d.toUTCString()
+//alert (utcstr);
+document.getElementById('timestamp2').value= utcstr;
+}
+
+function TimeStamp(){
+var d1 = new Date();
+mtime = d1.getTime();
+var thedatetime=  document.getElementById('UDTGfld').value;
+
+var thedatetime=thedatetime.replace(/-/g, ',');
+var thedatetime=thedatetime.replace(/:/g, ',');
+//alert ('the dt '+thedatetime);
+var thedatetime=thedatetime.replace(' ', ',');
+var thedatetime = thedatetime.replace("Z", "") ;
+//alert ('the dt '+thedatetime);
+var thesplit = thedatetime.split (',');
+var d = new Date(Date.UTC(parseInt(thesplit[0]),parseInt(thesplit[1]),parseInt(thesplit[2]),parseInt(thesplit[3]),parseInt(thesplit[4]),parseInt(thesplit[5])));
+//alert (thesplit[1]);
+//var d= new Date(Date.parse('2020/11/24 15:30:01'));
+  var nyyyy = d.getUTCFullYear();
+  nyyyy= nyyyy.toString();
+
+  var nMM = d.getUTCMonth();
+  if(nMM<10) {nMM= '0'+nMM}
+ nMM=nMM.toString()
+var ndd = d.getUTCDate();
+  if(ndd<10) {ndd= '0'+ndd}
+  ndd=ndd.toString()
+ // alert(ndd);
+  var nhh = d.getUTCHours();
+nhh=nhh.toString();
+ if(nhh.length <2) {nhh= '0'+nhh}
+// alert ('after hour'+nhh);
+    var nmm = d.getUTCMinutes();
+	  nmm=nmm.toString();
+	if(nmm.length <2) {nmm= '0'+nmm}
+	 var nss = d.getUTCSeconds();
+	
+  nss=nss.toString()
+   if(nss.length <2) {nss= '0'+nss}
+//
+var test = (thesplit[0])+(thesplit[1])+(thesplit[2])+(thesplit[3])+(thesplit[4])+(thesplit[5]);
+
+
+test = test.replace(/\s/g,'');
+ document.getElementById("timestamp").value = test; ;
+    document.getElementById("timestamp2").value= test;
+ //x=nyyyy+nmm+ndd+nhh+nmm+nss;
+  // document.getElementById("timestamp2").value = nyyyy+nMM+ndd+nhh+nmm+nss
+  // alert (nyyyy+nMM+ndd+nhh+nmm+nss);
+   var x=(document.getElementById("timestamp2").value);
+if (x.search("NaN")!==-1){alert ('Invalid date please enter UTC date time as yyyy-mm-dd hh:mm:ssZ\n \nDEFAULTING  to current UTC Time.');DateTime('autozulu','UDTGfld', true); }
+}
+ 
+ function Fixfields() {  
+AutoGrowTextArea(document.getElementById("MsgTo"));
+AutoGrowTextArea(document.getElementById("MsgCc"));
+AutoGrowTextArea(document.getElementById("line1"));
+AutoGrowTextArea(document.getElementById("line2"));
+AutoGrowTextArea(document.getElementById("line3"));
+AutoGrowTextArea(document.getElementById("line4"));
+AutoGrowTextArea(document.getElementById("line5"));
+AutoGrowTextArea(document.getElementById("line6"));
+AutoGrowTextArea(document.getElementById("line7"));
+AutoGrowTextArea(document.getElementById("line8"));
+AutoGrowTextArea(document.getElementById("line9"));
+AutoGrowTextArea(document.getElementById("line10"));
+AutoGrowTextArea(document.getElementById("line11"));
+AutoGrowTextArea(document.getElementById("line12"));
+AutoGrowTextArea(document.getElementById("line13"));
+AutoGrowTextArea(document.getElementById("Message"));
+}
+
+function Checkifinbrowser() {
+  var x= document.getElementById("testCall").value; 
+  var n = x.search("{Msg");
+  if (n>-1) { 
+  document.getElementById('Submit').style.visibility='hidden';
+  document.getElementById("MsgSender").value = '';
+  //test 
+  //document.getElementById('savebtn').style.visibility='hidden';
+  //document.getElementById('loadbtn').style.visibility='hidden';
+  //document.getElementById('resetbtn').style.visibility='hidden';
+  document.getElementById('MGRS').readOnly = true;
+  document.getElementById('gpsLat').readOnly = true;
+  document.getElementById('gpsLon').readOnly = true;
+  document.getElementById('GPSnote').innerHTML= 'To enter coordinates, you must run this from Winlink Express.';
+  alert('You are running this form outside of Winlink.\n \nWhen you have completed the form, SAVE the data and then give or send the SAVED data file to the radio operator. The operator will load the SAVED data into the correct form and send via winlink. ');
+  } else {document.getElementById('Submit').style.visibility='visible';  }
+  // document.getElementById('testlnkbtn').style.visibility='hidden';
+}
+
+
+function copyGPS() {
+var z1 = '{Latitude}';
+var z2= '{Longitude}';
+document.getElementById('gpsLat').value =z1;
+document.getElementById('gpsLon').value =z2;
+var GPSstr= document.getElementById("ExtGPS").value;
+var nameArr = GPSstr.split(" ");
+var a =nameArr[0];
+var b =nameArr[1];
+if(!isNaN (a)){document.getElementById('gpsLat').value =a;store();}
+if(!isNaN (b)){document.getElementById('gpsLon').value =b;store();}
+}
+
+
+function isNumberKey(evt) {
+var charCode = (evt.which) ? evt.which : event.keyCode
+//if (charCode =45){alert('45')} 
+if(charCode ==13){return false;}
+if (charCode > 32 && (charCode < 45 || charCode > 57))
+//if (charCode > 32 && (charCode < 40 )) event.keyCode==13
+return false;
+return true;
+}
+
+function GetDefaults (){
+s = '{latitude}';
+var num =s;
+z1 =(Number(num));
+z2 = (isNaN (z1));
+alert(z1);
+if (z1 !== 'NaN') {alert('lat error'); }
+}
+
+function CheckLat(SkipMsg){
+var latCheck = 1;
+var num =document.getElementById('gpsLat').value;
+if (num=='') {document.getElementById('MGRS').value = '';
+		document.getElementById('GPS2').value = '';}
+z1 =(Number(num));
+z2 = (isNaN (z1));
+if (z1 == 'NaN') {alert ('error')}
+if ((num <-90)  || ( num >90) || isNaN (z1) ) { document.getElementById('gpsLat').value='';
+//alert ('Latitude must be between -90 and 90\n\nBy default the calculated Latitude from the Grid Square entered in Winlink Express Setup will be used. '); 
+alert ('Latitude must be between -90 and 90');
+ document.getElementById('gpsLat').value ='';
+		document.getElementById('gpsLat').focus();
+		document.getElementById('MGRS').value = '';
+		document.getElementById('GPS2').value = '';
+		var latCheck = 0;
+}
+
+return latCheck;
+}
+
+function CheckLon(SkipMsg){
+var lonCheck = 1;
+var num =document.getElementById('gpsLon').value;
+if (num=='') {document.getElementById('MGRS').value = '';
+		document.getElementById('GPS2').value = '';}
+z1 =(Number(num));
+z2 = (isNaN (z1));
+
+if ((num <-180) || ( num >180) || isNaN (z1) ) { document.getElementById('gpsLon').value='';
+alert ('Longitude must be between -180 and 180 '); 
+//alert ('Longitude must be between -180 and 180\n\nBy default the calculated Latitude from the Grid Square entered in Winlink Express Setup will be used. '); 
+ document.getElementById('gpsLon').value = '';
+		document.getElementById('MGRS').value = '';
+		document.getElementById('GPS2').value = '';
+		var lonCheck = 0;
+
+} 
+
+return lonCheck;
+}
+
+
+function checkLatLon() {
+var cnt = 1;
+//var x1=0; var x2=0;
+x1 = CheckLat(true);
+x2 = CheckLon(true);
+
+if (x1==1 && x2==1) {// now set string for latlon
+	var mlat = document.getElementById('gpsLat').value;
+	var mlon = document.getElementById('gpsLon').value;
+	document.getElementById('GPS2').value =mlat+','+mlon;
+	
+	convertthis();
+} 
+}
+
+function checkform(){
+num1 = parseFloat(document.getElementById('gpsLat').value);
+num2 = parseFloat (document.getElementById('gpsLon').value);
+
+if (isNaN(num1) | isNaN(num2)){  document.getElementById('gpsLon').value = '{longitude}';  
+document.getElementById('gpsLat').value = '{latitude}';
+checkLatLon();
+	return confirm('You have not entered valid GPS coordinates. \nBy default, the Latitude and Longitude will be calculated from your Grid Square.')}}
+
+function MGRSString () {
+//function MGRSString (51.172,-1.779)
+// 51.172,-1.779  38.556, -121.793
+ //var Lat = 38.556; var Long=-121.793; 
+//var Lat1 = 38.556; var Long1=-121.793; 
+//var thestring= document.getElementById("GPS2").value;
+var thestring= document.getElementById("GPS2").value;
+ var res = thestring.split(",");
+ var Lat = parseFloat(res[0]); var Long=parseFloat(res[1]); 
+
+if (isNaN(Lat)) {return} 
+if (isNaN(Long)) {return} 
+ latLonToGridSquare(res[0],res[1]);
+// var Long = res[1]; ('long >'+Long+'<');
+ //Lat=38.556; Long=-121.793
+if (Lat < -80) return 'Too far South' ; if (Lat > 84) return 'Too far North' ;
+var c = 1 + Math.floor ((Long+180)/6);
+var e = c*6 - 183 ;
+var k = Lat*Math.PI/180; 
+var l = Long*Math.PI/180;
+var m = e*Math.PI/180;
+var n = Math.cos (k);
+var o = 0.006739496819936062*Math.pow (n,2);
+var p = 40680631590769/(6356752.314*Math.sqrt(1 + o));
+var q = Math.tan (k);
+var r = q*q;
+var s = (r*r*r) - Math.pow (q,6);
+var t = l - m;
+var u = 1.0 - r + o;
+var v = 5.0 - r + 9*o + 4.0*(o*o);
+var w = 5.0 - 18.0*r + (r*r) + 14.0*o - 58.0*r*o;
+var x = 61.0 - 58.0*r + (r*r) + 270.0*o - 330.0*r*o;
+var y = 61.0 - 479.0*r + 179.0*(r*r) - (r*r*r);
+var z = 1385.0 - 3111.0*r + 543.0*(r*r) - (r*r*r);
+
+var aa = p*n*t + (p/6.0*Math.pow (n,3)*u*Math.pow (t,3)) + (p/120.0*Math.pow (n,5)*w*Math.pow (t,5)) + (p/5040.0*Math.pow (n,7)*y*Math.pow (t,7));
+var ab = 6367449.14570093*(k - (0.00251882794504*Math.sin (2*k)) + (0.00000264354112*Math.sin (4*k)) - (0.00000000345262*Math.sin (6*k)) + (0.000000000004892*Math.sin (8*k))) + (q/2.0*p*Math.pow (n,2)*Math.pow (t,2)) + (q/24.0*p*Math.pow (n,4)*v*Math.pow (t,4)) + (q/720.0*p*Math.pow (n,6)*x*Math.pow (t,6)) + (q/40320.0*p*Math.pow (n,8)*z*Math.pow (t,8));
+aa = aa*0.9996 + 500000.0;
+
+ab = ab*0.9996; if (ab < 0.0) ab += 10000000.0;
+var ad = 'CDEFGHJKLMNPQRSTUVWXX'.charAt (Math.floor (Lat/8 + 10));
+var ae = Math.floor (aa/100000);
+var af = ['ABCDEFGH','JKLMNPQR','STUVWXYZ'][(c-1)%3].charAt (ae-1);
+var ag = Math.floor (ab/100000)%20;
+var ah = ['ABCDEFGHJKLMNPQRSTUV','FGHJKLMNPQRSTUVABCDE'][(c-1)%2].charAt (ag);
+function pad (val) {if (val < 10) {val = '0000' + val} else if (val < 100) {val = '000' + val} else if (val < 1000) {val = '00' + val} else if (val < 10000) {val = '0' + val};return val};
+aa = Math.floor (aa%100000); aa = pad (aa); 
+ab = Math.floor (ab%100000); ab = pad (ab);
+//var mrgs= c + ad + ' ' + af + ah + ' ' + aa + ' ' + ab;
+var MRGS2=c + ad + ' ' + af + ah + ' ' + aa + ' ' + ab;
+var mrgs= c + ad + af + ah  + aa + ab;
+document.getElementById('MGRS').value =mrgs;
+store();
+//document.getElementById('MGRS').value =mrgs;
+//document.getElementById('MGRS2').value =MRGS2;
+}
+
+function Flip() {  
+var withspace = document.getElementById('WithSpaces').value;
+//document.getElementById('MGRS').value =mrgs;
+   var Checked = document.getElementById("Format").checked;
+   
+    document.getElementById('addformat').value =Checked;
+   if (Checked) { document.getElementById('MGRS').value =withspace;}  else{document.getElementById('MGRS').value =nospace;}
+
+}  
+
+function checkformgrs(thestring){
+//var thestring= document.getElementById("MGRS").value;
+var thestring= thestring.replace(/\s/g, '');
+ document.getElementById("MGRS").value = thestring;
+var spc = thestring.split(" ");
+ var n = thestring.search(",");
+ var nlen=thestring.length;
+if (n>0) {alert('Please correct your coordinates --\nEnter valid MGRS string.\nExample: 10SFH0514968253 or 10S FH 05149 68253" '); document.getElementById('MGRS').value='';}
+if(nlen<12){alert('Please correct your coordinates --\nEnter valid MGRS string.\nExample: 10SFH0514968253 or 10S FH 05149 68253'); document.getElementById('MGRS').value=''; return}
+document.getElementById('gpsLat').value = '';
+document.getElementById('gpsLon').value = '';
+if (spc.length >2){(thestring);
+ } else{
+ 
+ var n = thestring.search(",")
+var spc = thestring.split(" ");
+//(spc.length);
+if (n ==-1) {// try to parse
+var str = document.getElementById("MGRS").value;  
+var res = str.substring(0, 3);
+    var res1 = str.substring(3, 5);
+	// check len
+	var checklen = str.substring(5, 20);
+	// alert (checklen);
+	
+if (checklen.length ==10) {
+     var res2 = checklen.substring(0, 5); 
+     var res3 = checklen.substring(5, 15);
+	} //if 8
+    if (checklen.length == 8) {
+	 var res2 = checklen.substring(0, 4); var res2 =  res2+'0';
+     var res3 = checklen.substring(4, 13); var res3 = res3 + '0'; 
+	}
+	LatLongFromMGRSstring(res+' '+res1+' '+res2+ ' '+res3);
+
+document.getElementById("MGRS").value = res+res1+res2+res3;
+}
+}
+}
+
+function convertthis(){
+//document.getElementById('MGRS').value ='';
+var nameArr=[];
+var thestring= document.getElementById("GPS2").value;
+//(thestring);
+document.getElementById("GPS2").value = thestring;
+ var n = thestring.search(",");
+ var n1= thestring.search(" ");
+var res = thestring.split(",");
+var p=res.length;
+//alert('p='+p+' ' +res[0]+' '+res[1]);
+if (p==2){MGRSString(); } else 
+{ ( "Please correct your coordinates --\nEnter Coordinates in decimal format with the Lat and Lon separated by a comma.\nExample: 38.556724, -121.793285 " );
+document.getElementById('GPS2').value ='';
+document.getElementById('MGRS').value ='';
+document.getElementById("GPS2").focus()}
+}
+
+
+function LatLongFromMGRSstring (a) {
+var b = a.trim();
+b = b.match(/\S+/g);
+if (b == null || b.length != 4) return [false,null,null];
+var c = (b[0].length < 3) ? b[0][0] : b[0].slice(0,2);
+var d = (b[0].length < 3) ? b[0][1] : b[0][2];
+var e = (c*6-183)*Math.PI / 180;
+var f = ["ABCDEFGH","JKLMNPQR","STUVWXYZ"][(c-1) % 3].indexOf(b[1][0]) + 1;
+var g = "CDEFGHJKLMNPQRSTUVWXX".indexOf(d);
+var h = ["ABCDEFGHJKLMNPQRSTUV","FGHJKLMNPQRSTUVABCDE"][(c-1) % 2].indexOf(b[1][1]);
+var i = [1.1,2.0,2.8,3.7,4.6,5.5,6.4,7.3,8.2,9.1,0,0.8,1.7,2.6,3.5,4.4,5.3,6.2,7.0,7.9];
+var j = [0,2,2,2,4,4,6,6,8,8,0,0,0,2,2,4,4,6,6,6];
+var k = i[g];
+var l = Number(j[g]) + h / 10;
+if (l < k) l += 2;
+var m = f*100000.0 + Number(b[2]);
+var n = l*1000000 + Number(b[3]);
+m -= 500000.0;
+if (d < 'N') n -= 10000000.0;
+m /= 0.9996; n /= 0.9996;
+var o = n / 6367449.14570093;
+var p = o + (0.0025188266133249035*Math.sin(2.0*o)) + (0.0000037009491206268*Math.sin(4.0*o)) + (0.0000000074477705265*Math.sin(6.0*o)) + (0.0000000000170359940*Math.sin(8.0*o));
+var q = Math.tan(p);
+var r = q*q;
+var s = r*r;
+var t = Math.cos(p);
+var u = 0.006739496819936062*Math.pow(t,2);
+var v = 40680631590769 / (6356752.314*Math.sqrt(1 + u));
+var w = v;
+var x = 1.0 / (w*t); w *= v;
+var y = q / (2.0*w); w *= v;
+var z = 1.0 / (6.0*w*t); w *= v;
+var aa = q / (24.0*w); w *= v;
+var ab = 1.0 / (120.0*w*t); w *= v;
+var ac = q / (720.0*w); w *= v;
+var ad = 1.0 / (5040.0*w*t); w *= v;
+var ae = q / (40320.0*w);
+var af = -1.0-u;
+var ag = -1.0-2*r-u;
+var ah = 5.0 + 3.0*r + 6.0*u-6.0*r*u-3.0*(u*u)-9.0*r*(u*u);
+var ai = 5.0 + 28.0*r + 24.0*s + 6.0*u + 8.0*r*u;
+var aj = -61.0-90.0*r-45.0*s-107.0*u + 162.0*r*u;
+var ak = -61.0-662.0*r-1320.0*s-720.0*(s*r);
+var al = 1385.0 + 3633.0*r + 4095.0*s + 1575*(s*r);
+var lat = p + y*af*(m*m) + aa*ah*Math.pow(m,4) + ac*aj*Math.pow(m,6) + ae*al*Math.pow(m,8);
+var lng = e + x*m + z*ag*Math.pow(m,3) + ab*ai*Math.pow(m,5) + ad*ak*Math.pow(m,7);
+lat = lat*180 / Math.PI;
+lat = lat.toFixed (4);
+lng = lng*180 / Math.PI;
+lng = lng.toFixed (4);
+
+document.getElementById('GPS2').value = lat+','+lng;
+//document.getElementById('dd').value = lat+','+lng;
+document.getElementById('gpsLat').value = lat;
+document.getElementById('gpsLon').value = lng;
+//gpsLat
+convertthis();
+//return [true,lat,lng];
+
+}
+
+function fix(s) {
+var s = s.replace(/(\r\n|\n|\r)/gm," "); 
+return s;
+}
+
+function MakeYesNo(s) {
+var s = s.replace(/M=1\n/gm,"M=YES\n"); 
+var s = s.replace(/M=2\n/gm,"M=NO\n");
+var s = s.replace(/M=0\n/gm,"M=Unknown\n");
+return s;
+
+}
+
+function createjson () {
+var jsontext =document.getElementById('FormData').value;
+
+document.getElementById('parseme').value = '';
+// var jsontext=jsontext.replace =FormData.txt;
+
+//MapFileName:'SPOTREP-2'
+var temp1= document.getElementById('gpsLat').value;
+var jsontext=jsontext.replace('z1', temp1);
+temp1= document.getElementById('gpsLon').value;
+var jsontext=jsontext.replace('z2', temp1);
+//var temp1= document.getElementById('UDTGfld').value;
+//var jsontext=jsontext.replace('j3', temp1);
+
+temp1= document.getElementById('Title').value;
+var jsontext=jsontext.replace('tagency', temp1);
+
+temp1= document.getElementById('City').value;
+var jsontext=jsontext.replace('tCity', temp1);
+
+temp1= document.getElementById('County').value;
+var jsontext=jsontext.replace('tCounty', temp1);
+
+temp1= document.getElementById('State').value;
+var jsontext=jsontext.replace('tState', temp1);
+
+temp1= document.getElementById('Neighborhood').value;
+var jsontext=jsontext.replace('tNeighborhood', temp1);
+
+temp1= document.getElementById('Concern').value;
+var jsontext=jsontext.replace('tConcern', temp1);
+
+temp1= document.getElementById('MsgNR').value;
+var jsontext=jsontext.replace('tMsgNR', temp1);
+
+temp1= document.getElementById('POC').value;
+var jsontext=jsontext.replace('tPOC', temp1);
+temp1= document.getElementById('POCPhone').value;
+var jsontext=jsontext.replace('tPOCPhone', temp1);
+
+temp1= document.getElementById('Precedence').value;
+var jsontext=jsontext.replace('tPrecedence', temp1);
+
+temp1= document.getElementById('line1').value;
+var jsontext=jsontext.replace('tline1', temp1);
+temp1= document.getElementById('line1d').value;
+var jsontext=jsontext.replace('tline1d', temp1);
+
+temp1= document.getElementById('line2').value;
+var jsontext=jsontext.replace('tline2', temp1);
+temp1= document.getElementById('line2d').value;
+var jsontext=jsontext.replace('tline2d', temp1);
+
+temp1= document.getElementById('line3').value;
+var jsontext=jsontext.replace('tline3', temp1);
+temp1= document.getElementById('line3d').value;
+var jsontext=jsontext.replace('tline3d', temp1);
+
+temp1= document.getElementById('line4').value;
+var jsontext=jsontext.replace('tline4', temp1);
+temp1= document.getElementById('line4d').value;
+var jsontext=jsontext.replace('tline4d', temp1);
+
+temp1= document.getElementById('line5').value;
+var jsontext=jsontext.replace('tline5', temp1);
+temp1= document.getElementById('line5d').value;
+var jsontext=jsontext.replace('tline5d', temp1);
+
+temp1= document.getElementById('line6').value;
+var jsontext=jsontext.replace('tline6', temp1);
+temp1= document.getElementById('line6d').value;
+var jsontext=jsontext.replace('tline6d', temp1);
+
+temp1= document.getElementById('line7').value;
+var jsontext=jsontext.replace('tline7', temp1);
+temp1= document.getElementById('line7d').value;
+var jsontext=jsontext.replace('tline7d', temp1);
+
+temp1= document.getElementById('line8').value;
+var jsontext=jsontext.replace('tline8', temp1);
+temp1= document.getElementById('line8d').value;
+var jsontext=jsontext.replace('tline8d', temp1);
+
+temp1= document.getElementById('line9').value;
+var jsontext=jsontext.replace('tline9', temp1);
+temp1= document.getElementById('line9d').value;
+var jsontext=jsontext.replace('tline9d', temp1);
+
+temp1= document.getElementById('line10').value;
+var jsontext=jsontext.replace('tline10', temp1);
+temp1= document.getElementById('line10d').value;
+var jsontext=jsontext.replace('tline10d', temp1);
+
+temp1= document.getElementById('line11').value;
+var jsontext=jsontext.replace('tline11', temp1);
+temp1= document.getElementById('line11d').value;
+var jsontext=jsontext.replace('tline11d', temp1);
+
+temp1= document.getElementById('line12').value;
+var jsontext=jsontext.replace('tline12', temp1);
+temp1= document.getElementById('line12d').value;
+var jsontext=jsontext.replace('tline12d', temp1);
+
+
+document.getElementById('FormData').value= jsontext;
+document.getElementById('attached_text').value = jsontext;
+var attached_file = 'FormData.txt';
+
+}
+
+function splitPaste(str) {
+var str = str.replace(",", " ");
+var str = str.replace("  ", " ");
+var d= str.split(' ');
+var cnt = d.length;
+if (cnt >1) {
+document.getElementById('gpsLat').value =d[0];
+document.getElementById('gpsLon').value =d[1];//38.30336525671668, -122.02022176466537
+
+}
+}
+
+latLonToGridSquare = function(param1,param2){
+  var lat=-100.0;
+  var lon=0.0;
+  var adjLat,adjLon,GLat,GLon,nLat,nLon,gLat,gLon,rLat,rLon;
+  var U = 'ABCDEFGHIJKLMNOPQRSTUVWX'
+  var L = U.toLowerCase();
+  // support Chris Veness 2002-2012 LatLon library and
+  // other objects with lat/lon properties
+  // properties could be getter functions, numbers, or strings
+  function toNum(x){
+    if (typeof(x) === 'number') return x;
+    if (typeof(x) === 'string') return parseFloat(x);
+    if (typeof(x) === 'function') return parseFloat(x());
+   // 9-20-20 ( "HamGridSquare -- toNum -- can not convert input: "+x);
+  }
+  if (typeof(param1)==='object'){
+    if (param1.length === 2){
+      lat = toNum(param1[0]);
+      lon = toNum(param1[1]);
+    } else if (('lat' in param1) && ('lon' in param1)){
+      lat = toNum(param1.lat);
+      lon = toNum(param1.lon);
+    } else if (('latitude' in param1) && ('longitude' in param1)){
+      lat = toNum(param1.latitude);
+      lon = toNum(param1.longitude);
+    } else {
+      ( "Please correct your coordinates -- "+param1);
+    }
+  } else {
+    lat = toNum(param1);
+    lon = toNum(param2);
+  }
+  //if (isNaN(lat)) throw "lat is NaN";
+   if (isNaN(lat)) return;
+// if (isNaN(lon)) throw "lon is NaN";
+ if (isNaN(lon)) {return} 
+  if (Math.abs(lat) === 90.0) throw "grid squares invalid at N/S poles";
+  if (Math.abs(lat) > 90)  ("invalid latitude: "+lat);
+  if (Math.abs(lon) > 180) ( "invalid longitude: "+lon);
+  adjLat = lat + 90;
+  adjLon = lon + 180;
+  GLat = U[Math.trunc(adjLat/10)];
+  GLon = U[Math.trunc(adjLon/20)];
+  nLat = ''+Math.trunc(adjLat % 10);
+  nLon = ''+Math.trunc((adjLon/2) % 10);
+  rLat = (adjLat - Math.trunc(adjLat)) * 60;
+  rLon = (adjLon - 2*Math.trunc(adjLon/2)) *60;
+  gLat = L[Math.trunc(rLat/2.5)];
+  gLon = L[Math.trunc(rLon/5)];
+  var mygrid = GLon+GLat+nLon+nLat+gLon+gLat;
+  //( 'line 52 '+GLon+GLat+nLon+nLat+gLon+gLat);
+  document.getElementById('Grid').value =mygrid;
+}
+
+function calculateChecksum() {
+var sum = 0;
+for (var i = 1; i <= 12; i++) {
+  var value = document.getElementById('line' + i).value.charAt(0);
+  sum += parseInt(value.charAt(0));
+}
+document.getElementById('CheckSum').value = sum;
+}
+
+</script>
+</head>
+<body>
+
+<form  style="font-family: Arial;" pbzloc="3" onsubmit="return confirm('To complete your form submission, click OK and close the open browser window. You will return to the new message window so you can post your message to the outbox');" method="post" id="myform" enctype="multipart/form-data" action="http://{FormServer}:{FormPort}">
+<div id="pop1" class="pop-up"><!-- The pop-up block -->
+<div class="popBox"><!-- If the content becomes larger than the pop-up this div will scroll the content -->
+<div class="popScroll"><!-- Test for help starts here -->
+
+</h4>
+  <div align="left"><strong>ICACS Situation Report
+  </strong>
+</div>
+<p align="left">Stations use this form to report abnormal situations based on firsthand knowledge at their location. </p>
+<p align="left">Information in this report aids the SEOC Team in determining which areas are experiencing infrastructure degradation and failures.</p>
+<p align="left">If your local situation is LIFE CRITICAL, report via 911. If 911 services are not available, a reporter may use this form and mark the block for LIFE CRITICAL; the reporter should describe the situation and provide the residential address. </p>
+<p align="left">To display the Field Situational Report map you must provide the GPS coordinates of the event location if different from your grid square location registered in Winlink Express. Stations are encouraged to add GPS information for the event if different from you home (registered) location.</p>
+<p align="left">If you leave the LAT/LON fields empty, by default, the LAT/LON calculated from your grid square in Express will be used. </p>
+<p align="left">LAT/LON: The form accepts only Decimal Degree latitude and longitude. 4 decimals are preferred. </p>
+<p align="left">N/E/S/W: North and East are positive numbers in Decimal Degrees, South and West are negative numbers in Decimal Degrees. For example, the Hollywood Sign is located at Decimal Degrees 34.1341, -118.3215</p>
+<p align="left">You may also enter a valid MGRS position.<br>
+</p>
+<p align="left">Notes:<br /> POC: Point of contact. Can be different than the FROM call, who is sending the message.<br>
+</p>
+</div>
+
+<!-- The close pop-up link correctly positioned at the end of the content block -->
+<a href="#links" class="close"><span>Back
+to links</span></a> </div>
+</div>
+
+<table width="912" border="0" align="left" style="width: 1045px; height: 482px;">
+<tbody>
+<tr>
+<td width="906">
+<table style="font-size: 14px; width: 897px; height: 556px;" border="1" bordercolor="#999999" cellpadding="2" cellspacing="0">
+<tbody>
+<tr>
+
+<td colspan="2" style="vertical-align: top; height: 8%; background-color: #dee9f9; text-align: center;"><p align="center" class="style2">   <span class="style3">ICACS Situation Report</span>
+  <div align="center"><span class="style3"  id="SubjectText">General</span>      </div>
+  <p><table width="96%"  border="0" cellspacing="0" cellpadding="1">
+  <tr>
+    <!-- The following table is hidden 2024-09-20 K7MHI -->
+    <td width="27%" nowrap="nowrap" hidden="true"><b><big>
+      <input type="regular" value="Setup" onclick="SetupTitle()" /></big></b><span class="style7"><big>&nbsp;Click to add agency or group name </big></span><span class="style8">&nbsp;</span> <small><span style="font-size: 12px;"></span></small></td>
+    <!-- Load button and Title-->
+    <td width="44%"><div align="center"><small style="color: rgb(0, 102, 0);">
+      <input name="loadbtn" type="button" id="loadbtn" onclick="document.getElementById('txtfiletoread').click();" value=" Load Field Situation data " />
+      <span style="font-size: 12px;"><span style="font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;</span></span><span style="font-size: 12px;">
+		  <input name="Title" type="hidden" id="Title" /></span></small></div></td>
+    <td width="29%"><div align="right"><span style="font-size: 12px;"><span style="font-size: 12px;"><span style="font-size: 12px;">&nbsp; &nbsp;&nbsp;</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="style43"><a href="#pop1" class="style41">Form info</a> </span>
+      </div>
+      <p></p></td>
+  </tr></table></td></tr>
+
+<tr>
+<td style="text-align: center; background-color: #f8f8ff;" colspan="2"><span style="font-style: italic;">For Non-Express recipients, this form is  sent as plain text in the message body.<br />
+  Once this page is submittefd No changes or editing of this message are allowed
+</span></td>
+</tr>
+<!-- Precedence Selector -->
+<tr>
+<td colspan="2" valign="top" style="vertical-align: top; text-align: justify;"><span style="font-size: 14px;">
+<pbzloc ="1" style="font-weight: normal;"></pbzloc></span><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"><br />
+<span style="font-size: 14px;"><span class="style2">&nbsp;</span>&nbsp;</span>PRECEDENCE:  
+<span style="font-size: 14px;">
+<select name="Precedence" size="1" id="Precedence">
+  <option value="Emergency Traffic">Emergency Traffic</option>
+  <option value="Priority Traffic">Priority Traffic</option>
+  <option value="Drill" selected="selected">Drill</option>
+</select>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> DATE/TIME: 
+<input name="UDTGfld" id="UDTGfld" title="You can overwrite if needed." onkeydown="return (event.keyCode!=13);" onclick=" DateTime('zulu','UDTGfld', false);" size="40" maxlength="40" /> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MSG # 
+<input name="MsgNR" id="MsgNR"  title="Message number; should be sequential." onkeypress="if(event.keyCode==13){return false;}" size="10"  />
+<br />
+<input name="timestamp" type="hidden" id="timestamp" size="30" />
+<input name="timestamp2" type="hidden" id="timestamp2" size="40" />
+<br />
+</pbzloc><span class="style2">&nbsp;</span>&nbsp;<pbzloc ="1" style="font-weight: normal;">FROM:<span style="font-size: 14px;"> &nbsp; </span><span style="font-size: 14px;"> &nbsp; </span><span style="font-size: 14px;"> &nbsp; </span>
+<input  maxlength="16" size="17" name="MsgSender" id="MsgSender"value="{MsgSender}" /> 
+&nbsp;</pbzloc></span>
+<input name="attached_file" type="hidden" id="attached_file" value="FormData.txt" />
+<input name="MapFileName" type="hidden" id="MapFileName" value="Field Situation Report" size="30" />
+<br /><textarea name="parseme" cols="60" id="parseme" style="display: none;"></textarea><input type="file" id="txtfiletoread" accept=".txt"  style="display: none;"/>
+<br />
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="9%"><span class="style3">&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;">TO:</pbzloc></span><span style="font-size: 14px"><pbzloc ="1" style="font-weight: normal;"></pbzloc><pbzloc ="1" style="font-weight: normal;"></pbzloc><pbzloc ="1" style="font-weight: normal;"></pbzloc></span><pbzloc ="1" style="font-weight: normal;">&nbsp;</pbzloc></td>
+    <td width="91%"><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;">
+      <textarea name="MsgTo" cols="100" rows="2" id="MsgTo" onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</pbzloc></span><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"> </pbzloc></span></td>
+  </tr>
+</table>
+<br />
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="9%"><span style="font-size: 14px;">&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;">INFO&nbsp;(CC)</pbzloc><pbzloc ="1" style="font-weight: normal;"></pbzloc><pbzloc ="1" style="font-weight: normal;">:&nbsp;</pbzloc></span><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"></pbzloc></span><pbzloc ="1" style="font-weight: normal;"></pbzloc></td>
+    <td width="91%"><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;">
+      <span style="font-size: 14px;"><span style="font-size: 14px;">
+      <textarea name="MsgCc" cols="100" rows="2" id="MsgCc" onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+      <span class="style37">      </span>
+      </span></span>    </pbzloc></span><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"></pbzloc></span></td>
+  </tr>
+</table>
+<p><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;">
+          <span style="font-size: 14px;">&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc>&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc><span class="style2">&nbsp;&nbsp;<pbzloc ="1" style="font-weight: normal;"></pbzloc></span></span><span class="style2" style="color: rgb(0, 153, 0);"><span style="color: rgb(0, 102, 0); font-style: italic;">Call signs or E-mails
+  entered into the <span style="font-weight: bold;">TO</span>
+  or <span style="font-weight: bold;">INFO</span>fields above, can be multiples separated by a semicolon ;</span></span></pbzloc></span><span class="style2" style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"></pbzloc></span><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"></pbzloc></span><span style="font-size: 14px;"><pbzloc ="1" style="font-weight: normal;"><br />
+  </pbzloc></span></p>
+</td>
+</tr>
+
+<!-- Neighborhood Question -->
+<tr valign="middle">
+<td colspan="5"><p><span class="style13"><span class="style37"></span><span style="font-size: 14px;"></span>
+<span>City:<input size="15" name="City" required="required" id="City"/></span>
+<span>County:<input name="County" type="text" size="7" value="Island" id="County"/></span>
+<span>State:<input name="State" type="text" value="WA" id="State" required="required" size="2" maxlength="2" /></span>
+<span>Neighborhood:<input name="Neighborhood" title="Common Name for area on island" type="text" size="15" required="required" id="Neighborhood"/></span>
+<span style="font-size: 14px;">#People:<input name="involved" size="5" type="text" id="involved" /></span></td>
+<input name="ExtGPS" type="hidden" id="ExtGPS" value="{GPS_SIGNED_DECIMAL}" />
+<input name="GPS2" type="hidden" id="GPS2" size="40" onchange="convertthis()" onkeypress="return isNumberKey(event)"  maxlength="40" title= "If entering manually use format: 38.5567,-121.7932" placeholder="Ex: 38.5567,-121.7932" /></td>
+</tr></td>
+<!--Life Critical Question -->
+<tr valign="middle">
+<td id="Critical" colspan="5" valign="top" bgcolor="#FFFFFF"><span style="font-size: 14px;">&nbsp; &nbsp;</span><span class="style45">Is there an EMERGENT/LIFE SAFETY Need? - Major Concern for the report?</span>                    
+<span style="font-size: 14px;"><strong><strong><strong>
+</strong></strong></strong></span><span style="font-size: 14px;"><strong><span style="font-size: 14px;"><strong><span style="font-size: 14px;"><strong>
+<input placeholder="Needs" name="Safetyneed" type="radio" value="YES" onclick="document.getElementById('k0').value =  this.value; Critical.style.background = '#fccac7'; " />
+</strong></span></strong></span>YES
+<input name="Safetyneed" type="radio"onclick="document.getElementById('k0').value =  this.value; Critical.style.background = '#FFFFFF';" value="NO" checked="checked" />
+NO </strong></span><span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;"><br />
+&nbsp;&nbsp;&nbsp;
+<textarea placeholder="What is the Major Concern for the report? If your local situation is LIFE CRITICAL, report via 911. If 911 services are not available, a reporter may use this form and mark the block for LIFE CRITICAL; the reporter should describe the situation and provide the residential address." name="Concern" cols="120" rows="4" id="Concern"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span> </span></span></span></span><br />
+</p></td></tr>
+<!-- lat lon location -->
+<td colspan="5"><p><span class="style13"><span class="style37">&nbsp; </span></span><span style="font-size: 14px;">&nbsp;</span><span class="style37">Latitude and longitude:&nbsp; &nbsp;LAT
+<input name="gpsLat" type="text" id="gpsLat" title= "If entering manually use format: 38.5567"  onchange="splitPaste(this.value);checkLatLon(); "  onkeypress="return isNumberKey(event)" size="12" placeholder="Ex: 38.5567" />
+&nbsp;&nbsp;&nbsp;LON
+<input name="gpsLon"  type="text" id="gpsLon"  onchange="CheckLon();checkLatLon()" onkeypress="return isNumberKey(event)" size="12" placeholder="Ex: -116.9824"  />
+<span style="font-family: Arial, Helvetica, sans-serif;;">
+<input name="GPS" type="hidden" id="GPS" value="{GPS_SIGNED_DECIMAL}" />
+<span style="font-family: Arial, Helvetica, sans-serif;;"><span class="style24"><span style="font-family: Arial, Helvetica, sans-serif;;"><span class="style24">.</span></span></span></span> <em>MGRS</em><span class="style12">
+<input name="MGRS" type="text" onkeypress="if(event.keyCode==13){return false;}"  title= "If entering manually use format: 11SNR0184195204 or 11S NR 01841 95204" placeholder="Ex:11SNR0184195204" id="MGRS" onchange="checkformgrs(this.value)"size="25" maxlength="25" />
+</span><em>&nbsp;Grid&nbsp;
+<input name="Grid" type="text" id="Grid" value="{GridSquare}" size="8" maxlength="8" readonly="readonly" />
+<span class="style12">&nbsp;</span></em></span></span><span class="style2"><span style="color: black;"><span style="font-family:  Arial, Helvetica, sans-serif;; color: black;"><span class="style12"><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="style24"><span  id="GPSnote">LAT and LON are required to map this SpotRep. If entering manually use Decimal Degree format or from an attached GPS device.</span> <br />
+<span style="color: black;"><span style="font-family:  Arial, Helvetica, sans-serif;; color: black;">&nbsp;<span class="style12">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;By default &nbsp;LAT,  LON and MGRS  to the center of the grid square listed in Express Settings</span></span></span></span></span></span></span></p>
+</td>
+</tr>
+  
+<!--end of report "header" the following is the list of detailed questions-->
+  
+<table width="100%"  border="0" cellpadding="4" cellspacing="0" bgcolor="#f8f8ff">
+
+<!-- 1. Types of Injuries -->
+<tr valign="middle">
+    <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">1. Types of Injuries</span></td>
+    <td width="71%"><span class="style37">
+  <select name="line1" id="line1" onchange="calculateChecksum()">
+        <option value="0 - Don't know">0 -Don't know</option>
+        <option value="1 - No injury">1- No injury</option>
+        <option value="2 - Minor or delayed">2 - Minor or delayed</option>
+        <option value="3 - Immediate">3 - Immediate</option>
+      </select>
+      <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+    </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+  <span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+  <span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+  <textarea placeholder="Detils if needed" name="line1D" cols="120" rows="1" id="line1D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+  </span></span></span></span></td>
+</tr>
+<!-- 2. Fires -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">2. Fires</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line2" id="line2" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - No">1 - No</option>
+      <option value="2 - Out">2 - Out</option>
+      <option value="3 - Yes">3 - Yes</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line2D" cols="120" rows="1" id="line2D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 3. Building Damage -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">3. Building Damage</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line3" id="line3" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 -Safe">1 -Safe</option>
+      <option value="2 - Damaged">2 - Damaged</option>
+      <option value="3 - Unsafe">3 - Unsafe</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line3D" cols="120" rows="1" id="line3D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 4. Water -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">4. Water</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line4" id="line4" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Available">1 - Available</option>
+      <option value="2 - Possible Contamination">2 - Possible Contamination</option>
+      <option value="3 - Not Available">3 - Not Available</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line4D" cols="120" rows="1" id="line4D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 5. Electric -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">5. Electric</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line5" id="line5" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Available">1 - Available</option>
+      <option value="2 - Intermittent Outages">2 - Intermittent Outage</option>
+      <option value="3 - No Power">3 - No Power</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line5D" cols="120" rows="1" id="line5D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 6. Sewer -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">6. Sewer</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line6" id="line6" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Working">1 - Working</option>
+      <option value="2 - Intermittent">2 - Intermittent</option>
+      <option value="3 - Not Working">3 - Not Working</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line6D" cols="120" rows="1" id="line6D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 7. Roads -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">7. Roads</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line7" id="line7" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - No Damage">1 - No Damage</option>
+      <option value="2 - Some Damage">2 - Some Damage</option>
+      <option value="3 - Not Usable">3 - Not Usable</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line7D" cols="120" rows="1" id="line7D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 8. Landlines -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">8. Landlines</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line8" id="line8" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Working">1 - Working</option>
+      <option value="2 - Intermittent Outages">2 - Intermittent Outages</option>
+      <option value="3 - Not Working">3 - Not Working</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line8D" cols="120" rows="1" id="line8D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 9. Cell -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">9. Cell</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line9" id="line9" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Working">1 - Working</option>
+      <option value="2 - Intermittent Outages">2 - Intermittent Outages</option>
+      <option value="3 - Not Working">3 - Not Working</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line9D" cols="120" rows="1" id="line9D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 10. Internet -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">10. Internet</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line10" id="line10" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Working">1 - Working</option>
+      <option value="2 - Intermittent Outages">2 - Intermittent Outages</option>
+      <option value="3 - Not Working">3 - Not Working</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line10D" cols="120" rows="1" id="line10D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 11. Flood Tsunami -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">11. Flood Tsunami</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line11" id="line11" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - No">1 - No</option>
+      <option value="2 - Minor Flooding">2 - Minor Flooding</option>
+      <option value="3 - Major Flooding">3 - Major Flooding</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line11D" cols="120" rows="1" id="line11D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 12. Bluff Landslide -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">12. Bluff Landslide</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line12" id="line12" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - No">1 - No</option>
+      <option value="2 - Yes, No Structure Damage">2 - Yes, No Structure Damage</option>
+      <option value="3 - Yes, Structure Damage">3 - Yes, Structure Damage</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line12D" cols="120" rows="1" id="line12D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- 13. Modified Mercalli Scale MikeMikeReport -->
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">13. Modified Mercalli Scale MikeMikeReport</span></td>
+  <td width="71%"><span class="style37">
+    <select name="line13" id="line13" onchange="calculateChecksum()">
+      <option value="0 - Don't know">0 - Don't know</option>
+      <option value="1 - Not Felt">1 - Not Felt</option>
+      <option value="2 - Felt By Persons at rest, specially on upper floors">2 - Felt By Persons at rest, specially on upper floors</option>
+      <option value="3 - Felt Indoors, objects swaying, like a heavy truck passing">3 - Felt Indoors, objects swaying, like a heavy truck passing</option>
+      <option value="4 - Windows, dishes rattle; standing cars rock; walls creak">4 - Windows, dishes rattle; standing cars rock; walls creak</option>
+      <option value="5 - Felt outdoors; liquids disturbed/spilled; pictures move; small items fall">5 - Felt outdoors; liquids disturbed/spilled; pictures move; small items fall</option>
+      <option value="6 - Windows, Dishes, Glassware broken; furniture moved">6 - Windows, Dishes, Glassware broken; furniture moved</option>
+      <option value="7 - Difficult to stand; noticed by drivers of cars, waves on pond, plaster cracks">7 - Difficult to stand; noticed by drivers of cars, waves on pond, plaster cracks</option>
+      <option value="8 - Steering of cars affected; chimneys fall; damage to buildings">8 - Steering of cars affected; chimneys fall; damage to buildings</option>
+    </select>
+    <input type="hidden" id="line1" name="line1" value="Unknown - N/A"/>
+  </span></td>
+</tr>
+<tr>
+<td colspan="2"><span style="font-size: 14px;">
+<span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span>
+<span style="font-size: 14px;"><span style="font-size: 14px;"><span style="font-size: 14px;">
+<textarea placeholder="Detils if needed" name="line13D" cols="120" rows="1" id="line13D"  onkeypress="if(event.keyCode==13){return false;}" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</span></span></span></span></td>
+</tr>
+<!-- Checksum -->
+</tr>
+<tr valign="middle">
+  <td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">CheckSum</span></td>
+  <td width="71%"><span class="style37">
+    <input type="text" id="CheckSum" size="2" name="CheckSum" value="0" readonly="readonly" />
+  </span>
+</td>
+</tr>
+
+
+
+<!-- Additional Comments -->
+<tr bgcolor="#f8f8ff">
+<td height="102" colspan="5" style="height: 88px; vertical-align: top; text-align: center;"><div align="left">
+  <p><span style="font-size: 14px;"></span><span class="style37">Additional Comments &nbsp;</span><span class="style37" style="font-style: italic"><small style="color: rgb(0, 102, 0);">Brief
+      summary of current situation - expected outage times, major observations, etc.</span><br />
+      <span style="font-size: 14px;"><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp; </span><span style="font-size: 12px;">&nbsp;</span></span><span style="font-size: 14px;"></span>
+      <textarea title="Be brief and concise." cols="120" rows="3" name="Message" id="Message"onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>      
+      <textarea name="attached_text"  cols="140" rows="3" id="attached_text" style="display: none;"></textarea>
+      <br />
+</p>
+</div></td>
+
+<!-- POC -->
+<tr valign="middle">
+<td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">POC</span></td>
+<td width="71%"><span class="style37">
+  <span style="font-size: 14px;">&nbsp;</span>
+  <input name="POC" type="text" id="POC" size="40" maxlength="40" />
+</tr>
+<tr valign="middle">
+<td width="29%" valign="top"><span style="font-size: 14px;">&nbsp;</span><span class="style37">POC Phone or E-mail</span></td>
+<td width="71%"><span class="style37"></span>
+  <span style="font-size: 14px;">&nbsp;</span>
+  <input name="POCPhone" type="text" id="POCPhone" size="40" maxlength="40" />
+</tr>
+
+<!--older code below whats this for-->
+<tr>
+<textarea name="FormData" cols="70" rows="25" id="FormData" style="display: none";>MapFileName:T=Field Situation Report
+Precedence:T=tPrecedence
+Agency:T=tagency
+Task Number:T=tMsgNR
+Need:T=tConcern
+Sender:T=j20
+DateTime:T=UDTGfld
+Latitude:T=z1
+Longitude:T=z2
+MGRS:T=mgrs  
+City:T=tCity
+County:T=tCounty
+State:T=tState
+Neighborhood:T=tNeighborhood
+line1:T=tline1
+line1D:T=tline1D
+line2:T=tline2
+line2D:T=tline2D
+line3:T=tline3
+line3D:T=tline3D
+line4:T=tline4
+line4D:T=tline4D
+line5:T=tline5
+line5D:T=tline5D
+line6:T=tline6
+line6D:T=tline6D
+line7:T=tline7
+line7D:T=tline7D
+line8:T=tline8
+line8D:T=tline8D
+line9:T=tline9
+line9D:T=tline9D
+line10:T=tline10
+line10D:T=tline10D
+line11:T=tline11
+line11D:T=tline11D
+line12:T=tline12
+line12D:T=tline12D
+line13:T=tline13
+line13D:T=tline13D
+CheckSum:T=tCheckSum
+POC:T=tPOC
+POCPhone:T=tPOCPhone
+</textarea>
+</tr>
+
+<!-- Submitting and the form footer -->
+<td style="height: 35px; text-align: justify; vertical-align: top;"> 
+<span style="font-family:  Arial, Helvetica, sans-serif;;">
+<input name="savebtn" type="button" id="savebtn"  onclick="SaveData()" value="Save ICACS Situation data" />
+<input value="Submit" style="height: 28px; width: 52px; " size="8" name="Submit" method="Post" id="Submit" onclick="checkform(); createjson();return store(); ";enctype="multipart/form-data" class="SubmitBtn1" type="submit" />
+<input name="resetbtn" type="reset" id="resetbtn" value="Reset Form" />
+<input name="testCall" type="hidden" id="testCall" value="{MsgSender}" size="14" maxlength="13" />
+<input name="Templateversion" type="hidden" id="Templateversion" value="ICACS Situation Report V1.0.0" />
+</span>
+</td>
+
+</tr>
+</tbody>
+</table>
+<br/>
+</td>
+</tr>
+</tbody>
+</table>
+</form>
+</body>
+</html>

@@ -1,0 +1,807 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" /><title>SitRep King Cnty WA - {StateNum}</title>
+
+<style type="text/css">
+@media print {
+#printPageButton {
+    display: none;
+  }
+  input {
+         outline: none !important;
+		box-shadow: none;
+		border: none;
+		}
+
+
+  .form-control, .form-control.nobug {
+border: 0;
+outline: 0;
+box-shadow: none;
+font-size:12px;
+}
+.form-control.nobug {
+transition: none; /*-- THIS IS IMPORTANT -- */
+}
+
+  }
+  body, td, th {
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+}
+.zentriert {
+text-align: center;
+font-size: 12px;
+}
+input, select {
+padding: 1px;
+-moz-border-radius-topleft: 2px;
+-moz-border-radius-topright: 2px;
+-moz-border-radius-bottomright: 2px;
+-moz-border-radius-bottomleft: 2px;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+text-align: left;
+font-weight: normal;
+font-style: normal;
+}
+textarea {
+padding: 1px;
+-moz-border-radius-topleft: 2px;
+-moz-border-radius-topright: 2px;
+-moz-border-radius-bottomright: 2px;
+-moz-border-radius-bottomleft: 2px;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+}
+.rechtsbuendig {
+text-align: right;
+font-size: 12px;
+}
+.SubmitBtn {
+text-align: right;
+font-size: 12px;
+}
+.version {
+color: #666666;
+position: relative;
+left: 0px;
+top: 3px;
+font-size: 12px;
+}
+</style>
+</head>
+<body>
+<form action="http://{FormServer}:{FormPort}" enctype="multipart/form-data" id="SitRep" method="post" onsubmit="return confirm('To complete your form submission, click OK and close the open browser window. You will return to the new message window so you can post your message to the outbox');" pbzloc="0" style="font-family: Arial Black;">
+<table style="height: 816px; width: 1071px;" align="center" border="0">
+<tbody>
+<tr>
+<td pbzloc="1">
+<table style="font-size: 14px; width: 837px; height: 2787px;" border="3" bordercolor="#999999" cellpadding="3" cellspacing="3">
+<tbody>
+<tr>
+<td style="vertical-align: top; text-align: center; background-color: rgb(153, 255, 255);" colspan="5"><small><b><big> &nbsp;<big>&nbsp;
+SITUATION REPORT</big></big></b><span style="font-size: 14px;"><big style="font-weight: bold;"><big><big>&nbsp;</big>&nbsp;</big></big></span></small><big>&nbsp;<small>&nbsp;</small></big><small>
+Vers 4 <br />
+King
+County Washington &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp;</small></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: bottom;" colspan="5"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Reporting Jurisdiction:&nbsp;
+      <input readonly="readonly" value="{var RepJur}" maxlength="100" name="RepJur" size="110" />
+&nbsp;</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;" colspan="5"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span> Date/Time: 
+      <input readonly="readonly" maxlength="24" name="Time" size="24" value="{var DateTime}" />
+    &nbsp;&nbsp;<span style="color: rgb(204, 0, 0);">Report Type:</span>&nbsp;&nbsp;
+      <input readonly="readonly" maxlength="11" size="11" name="RepType" value="{var RepType}" />
+&nbsp;State Mission #:&nbsp;
+  <input readonly="readonly" value="{var StateNum}" maxlength="35" name="StateNum" size="40" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: bottom;" colspan="5"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Operational Period:&nbsp;&nbsp;
+      <input readonly="readonly" value="{var OpPer}" maxlength="40" name="OpPer" size="45" />
+&nbsp; Incident Type: &nbsp;
+  <input readonly="readonly" value="{var IncType}" maxlength="40" name="IncType" size="45" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: bottom;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Contact Name:&nbsp;
+      <input readonly="readonly" value="{var ConName}" maxlength="30" name="ConName" size="35" />
+&nbsp;Phone:
+  <input readonly="readonly" value="{var ConPhone}" maxlength="30" name="ConPhone" size="35" /> 
+  <br />
+  <br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> Email:&nbsp;
+  <input readonly="readonly" value="{var ConEmail}" maxlength="30" name="ConEmail" size="35" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="text-align: center; vertical-align: middle;">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+<div align="left"><br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> EOC Hours:&nbsp;
+  <input readonly="readonly" value="{var EocHrs}" maxlength="35" name="EocHrs" size="40" />
+&nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp; Emergency Proclamation:&nbsp;
+  <input readonly="readonly" maxlength="4" size="4" name="EmerProc" value="{var EmerProc}" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </div></td>
+</tr>
+<tr>
+<td colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp; Current Situation:</span> <br />
+&nbsp; &nbsp; <br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> {var CurSit}<br />
+  <br />
+</div></td>
+</tr>
+<tr pbzloc="9">
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Government / Mutual Aid Requests</big>
+<span style="font-style: italic;">&nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; <span style="color: rgb(0, 102, 0);">Changes
+since last report?</span></span><span style="color: rgb(0, 102, 0);">&nbsp;</span>&nbsp;<input readonly="readonly" maxlength="4" size="4" name="GovChange" value="{var GovChange}" />
+</td>
+</tr>
+<tr>
+<td colspan="5" pbzloc="10" style="vertical-align: middle; text-align: center;"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Government Operational?&nbsp;&nbsp;      <input readonly="readonly" maxlength="4" size="4" name="GovOp" value="{var GovOp}" />
+    &nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp; Mutual Aid
+    Requested?&nbsp;&nbsp;    <input readonly="readonly" maxlength="4" size="4" name="GovMut" value="{var GovMut}" />  
+    <br />
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;<br />
+<span style="color: rgb(153, 51, 0);">&nbsp;</span> By Whom?&nbsp;
+  <input readonly="readonly" value="{var ByWhom}" maxlength="35" name="ByWhom" size="40" />
+&nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; To Whom?&nbsp;
+  <input readonly="readonly" value="{var ToWhom}" maxlength="35" name="ToWhom" size="40" />
+</div></td>
+</tr>
+<tr pbzloc="9">
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big>Weather &nbsp; &nbsp; </big>&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp;<span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report?</span>&nbsp;</span>
+<input readonly="readonly" maxlength="10" size="10" name="WXC" value="{var WXC}" />&nbsp;
+</td>
+</tr>
+<tr>
+<td colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"> &nbsp;Current Situation</span> <br />
+&nbsp;&nbsp; &nbsp;<br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> {var CurWX}<br />
+  <br />
+</div></td>
+</tr>
+<tr>
+<td style="width: 50%; vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big pbzloc="7"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Communications
+&nbsp; <small style="color: rgb(0, 102, 0);">&nbsp;<span style="font-style: italic;">Changes
+since last report?</span></small><span style="color: rgb(0, 102, 0);">&nbsp;</span>
+</big><input readonly="readonly" maxlength="10" size="10" name="Comm" value="{var Comm}" /><big>&nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp; Media &nbsp; &nbsp;<small style="font-style: italic; color: rgb(0, 102, 0);">Changes
+since last report<span style="font-style: italic;">?</span></small>&nbsp;&nbsp;</big><input readonly="readonly" maxlength="10" size="10" name="Media" value="{var Media}" /></td>
+</tr>
+<tr>
+<td colspan="5" style="background-color: white;"><div align="left"><span style="color: black;"><br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span> &nbsp; &nbsp;&nbsp;&nbsp; <span style="color: rgb(0, 102, 0);"><span style="color: black;">&nbsp;Frequency
+  or #</span>
+&nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;
+&nbsp; <span style="color: rgb(0, 102, 0);"><span style="color: black;">PIO Contact</span>&nbsp;</span>&nbsp;
+&nbsp; &nbsp; </div></td>
+</tr>
+<tr>
+<td colspan="5" style="width: 50%; vertical-align: top; text-align: justify;">800
+Megahertz&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<input readonly="readonly" value="{var Freq1}" maxlength="20" name="Freq1" size="25" />
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; Media Staging Area
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp; <input readonly="readonly" value="{var PIO1}" maxlength="40" name="PIO1" size="45" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: justify;">VHF/UHF&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; <input readonly="readonly" value="{var Freq2}" maxlength="20" name="Freq2" size="25" />
+&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp; Social
+Media &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <input readonly="readonly" value="{var PIO2}" maxlength="40" name="PIO2" size="45" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: justify;">Amateur
+Radio &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp;<input readonly="readonly" value="{var Freq3}" maxlength="20" name="Freq3" size="25" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp; Press
+Release
+Schedule &nbsp; <input readonly="readonly" value="{var PIO3}" maxlength="40" name="PIO3" size="45" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: justify;">&nbsp;Satellite
+Phone&nbsp;&nbsp;&nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp;<input readonly="readonly" value="{var Freq4}" maxlength="20" name="Freq4" size="25" />&nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp;Press Release
+Schedule &nbsp; &nbsp;&nbsp; <input readonly="readonly" value="{var PIO4}" maxlength="40" name="PIO4" size="45" /></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Fire
+/ Medical &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; </big><big style="color: rgb(0, 102, 0);" pbzloc="10"><small style="font-style: italic;">Changes
+since last report<span style="font-style: italic;">?</span></small></big><big>&nbsp;&nbsp;</big><input readonly="readonly" maxlength="10" size="10" name="Fire" value="{var Fire}" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Current
+  Objectives &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp;&nbsp;
+  <input readonly="readonly" value="{var Fire1}" maxlength="100" name="Fire1" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Resources
+  Needed &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <input readonly="readonly" value="{var Fire2}" maxlength="100" name="Fire2" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Field
+  Hospital Locations&nbsp;  <input readonly="readonly" value="{var Fire3}" maxlength="100" name="Fire3" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="width: 35%; vertical-align: top; text-align: justify; background-color: white;"><span style="color: black;">&nbsp; &nbsp; &nbsp;<br />
+&nbsp; &nbsp; &nbsp;&nbsp; Estimated Casualities</span><span style="color: rgb(0, 102, 0);">
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; <span style="color: black;">Location</span></span></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;">Injuries
+&nbsp; &nbsp;&nbsp; <input readonly="readonly" value="{var Cas1}" maxlength="6" name="Cas1" size="6" />&nbsp;&nbsp; &nbsp;
+&nbsp;&nbsp; <input readonly="readonly" value="{var Loc1}" maxlength="100" name="Loc1" size="110" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><span style="color: rgb(204, 0, 0);">Fatalities</span>
+&nbsp; <input readonly="readonly" value="{var Cas2}" maxlength="6" name="Cas2" size="6" />
+&nbsp; &nbsp;
+&nbsp;&nbsp; <input readonly="readonly" value="{var Loc2}" maxlength="100" name="Loc2" size="110" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;">Trapped
+&nbsp; &nbsp;<input readonly="readonly" value="{var Cas3}" maxlength="6" name="Cas3" size="6" /> &nbsp; &nbsp;&nbsp; &nbsp; <input readonly="readonly" value="{var Loc3}" maxlength="100" name="Loc3" size="110" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;">Missing
+&nbsp; &nbsp;&nbsp; <input readonly="readonly" value="{var Cas4}" maxlength="6" name="Cas4" size="6" />&nbsp;&nbsp;
+&nbsp;
+&nbsp; &nbsp;<input readonly="readonly" value="{var Loc4}" maxlength="100" name="Loc4" size="110" /></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Comments<br />
+&nbsp;</span>      <input readonly="readonly" value="{var FireCom}" maxlength="130" name="FireCom" size="140" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Police
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</big><big style="color: rgb(0, 102, 0);" pbzloc="6"><small style="font-style: italic;">Changes
+since last report<span style="font-style: italic;">?</span></small></big><big>&nbsp;&nbsp;</big><input readonly="readonly" maxlength="10" size="10" name="Police" value="{var Police}" /><big>
+&nbsp; &nbsp;</big></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> HazMat
+  Response&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var PD1}" maxlength="100" name="PD1" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Current
+  Objectives &nbsp; &nbsp;
+  <input readonly="readonly" value="{var PD2}" maxlength="100" name="PD2" size="110" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;&nbsp;Comments <br />
+  </span>&nbsp;
+  <input readonly="readonly" value="{var PD3}" size="140" name="PD3" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);"><big>Planning
+&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp;&nbsp; </big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;&nbsp;</span></small></big><input readonly="readonly" maxlength="10" size="10" name="Plan" value="{var Plan}" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;">Action</td>
+<td style="text-align: center; vertical-align: top;" colspan="3">Time</td>
+<td style="text-align: center; vertical-align: top;">Call
+Number</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Act1}" maxlength="75" size="80" name="Act1" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input readonly="readonly" value="{var Time1}" maxlength="13" size="15" name="Time1" /></td>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Call1}" maxlength="30" size="35" name="Call2" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Act2}" maxlength="75" size="80" name="Act2" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input readonly="readonly" value="{var Time2}" maxlength="13" size="15" name="Time2" /></td>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Call2}" maxlength="30" size="35" name="Call2" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Act3}" maxlength="75" size="80" name="Act3" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input readonly="readonly" value="{var Time3}" maxlength="13" size="15" name="Time3" /></td>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Call3}" maxlength="30" size="35" name="Call3" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Act4}" maxlength="75" size="80" name="Act4" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input readonly="readonly" value="{var Time4}" maxlength="13" size="15" name="Time4" /></td>
+<td style="text-align: center; vertical-align: top;"><input readonly="readonly" value="{var Call4}" maxlength="30" size="35" name="Call4" /></td>
+</tr>
+<tr>
+<td style="text-align: justify; vertical-align: bottom; background-color: rgb(255, 255, 204);" colspan="5"><big>Mass Care &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;</big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;&nbsp;</span></small></big><input readonly="readonly" maxlength="10" size="10" name="Mass" value="{var Mass}" /></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: justify;" colspan="5"><br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> # of Shelters (overnight)&nbsp; <input readonly="readonly" value="{var Shelt1}" maxlength="6" size="6" name="Shelt1" />
+&nbsp; &nbsp;&nbsp; Staff &nbsp;<input readonly="readonly" value="{var Staff1}" maxlength="6" size="6" name="Staff1" />
+&nbsp; &nbsp;&nbsp; Occupants &nbsp;<input readonly="readonly" value="{var Occ1}" maxlength="6" size="6" name="Occ1" />
+&nbsp; &nbsp; &nbsp;Pets <input readonly="readonly" value="{var Pets1}" maxlength="6" size="6" name="Pets1" /> &nbsp;
+&nbsp; Generator? &nbsp;<input readonly="readonly" maxlength="4" size="4" name="Gen1" value="{var Gen1}" /> <br />
+</td>
+</tr>
+<tr>
+<td colspan="5"><br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> Address <input readonly="readonly" value="{var Add1}" maxlength="75" size="80" name="Add1" />
+&nbsp; &nbsp;&nbsp; <span style="color: rgb(153, 51, 0);">Capacity</span>
+&nbsp;<input readonly="readonly" value="{var Cap1}" maxlength="6" size="6" name="Cap1" />&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;</td>
+</tr>
+<tr>
+<td colspan="5"><br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> # of Shelters (day)
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; <input readonly="readonly" value="{var Shelt2}" maxlength="6" size="6" name="Shelt2" />
+&nbsp; &nbsp;&nbsp; Staff &nbsp;<input readonly="readonly" value="{var Staff2}" maxlength="6" size="6" name="Staff2" />
+&nbsp;&nbsp; &nbsp; Occupants &nbsp;<input readonly="readonly" value="{var Occ2}" maxlength="6" size="6" name="Occ2" />
+&nbsp; &nbsp; &nbsp;Pets <input readonly="readonly" value="{var Pets2}" maxlength="6" size="6" name="Pets2" /> &nbsp;
+&nbsp; Generator?&nbsp;&nbsp;<input readonly="readonly" maxlength="4" size="4" name="Gen2" value="{var Gen2}" />
+&nbsp;&nbsp; &nbsp; &nbsp; </td>
+</tr>
+<tr>
+<td colspan="5"><br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> Address <input readonly="readonly" value="{var Add2}" maxlength="75" size="80" name="Add2" />
+&nbsp; &nbsp; &nbsp; <span style="color: rgb(153, 51, 0);">Capacity
+</span>&nbsp;<input readonly="readonly" value="{var Cap2}" maxlength="6" size="6" name="Cap2" /> &nbsp; </td>
+</tr>
+<tr>
+<td colspan="5"><br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> Community Points of
+Distribution (CPODS)&nbsp;#&nbsp; <input readonly="readonly" value="{var CPODS}" maxlength="6" size="6" name="CPODS" />&nbsp; &nbsp;Hours
+Operating&nbsp; <input readonly="readonly" value="{var Hours}" maxlength="20" size="25" name="Hours" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Generator?&nbsp; <input readonly="readonly" maxlength="4" size="4" name="Gen3" value="{var Gen3}" />&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; </td>
+</tr>
+<tr>
+<td colspan="5"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Address 
+      <input readonly="readonly" value="{var Add3}" maxlength="75" size="80" name="Add3" />
+&nbsp; &nbsp; <span style="color: rgb(153, 51, 0);">Capacity
+  </span>&nbsp;
+  <input readonly="readonly" value="{var Cap3}" maxlength="6" size="6" name="Cap3" />
+&nbsp;</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Comments<br />
+  </span>&nbsp;&nbsp;
+  <input readonly="readonly" value="{var MassCom}" size="140" name="MassCom" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td style="background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Maintenance </big><big>&nbsp;
+&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;
+&nbsp; &nbsp; </big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;&nbsp;</span></small></big><input readonly="readonly" maxlength="10" size="10" name="Main" value="{var Main}" /></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Roads
+    Closed<br />
+&nbsp;    <input readonly="readonly" value="{var Road1}" maxlength="30" size="35" name="Road1" />
+&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Road2}" maxlength="30" size="35" name="Road2" />
+&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Road3}" maxlength="30" size="35" name="Road3" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5">&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp; 
+  <div align="left">
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var Road4}" maxlength="30" size="35" name="Road4" />
+&nbsp;&nbsp;&nbsp;
+  <input readonly="readonly" value="{var Road5}" maxlength="30" size="35" name="Road5" />
+&nbsp;&nbsp;  <input readonly="readonly" value="{var Road6}" maxlength="30" size="35" name="Road6" />
+&nbsp;&nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5">&nbsp;&nbsp;
+  <div align="left">
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var Road7}" maxlength="30" size="35" name="Road7" />
+&nbsp;&nbsp;  <input readonly="readonly" value="{var Road8}" maxlength="30" size="35" name="Road8" />
+&nbsp;&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Road9}" maxlength="30" size="35" name="Road9" />
+  </div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Debris
+    Collection Sites
+        <br />
+&nbsp;
+    <input readonly="readonly" value="{var Deb1}" maxlength="30" size="35" name="Deb1" />
+&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Deb2}" maxlength="30" size="35" name="Deb2" />
+&nbsp; &nbsp;&nbsp;
+  <input readonly="readonly" value="{var Deb3}" maxlength="30" size="35" name="Deb3" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5">&nbsp;
+      <div align="left">
+        <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var Deb4}" maxlength="30" size="35" name="Deb4" />
+&nbsp;&nbsp;  <input readonly="readonly" value="{var Deb5}" maxlength="30" size="35" name="Deb5" />
+&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Deb6}" maxlength="30" size="35" name="Deb6" />
+      </div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">Comments </span><br />
+&nbsp;
+<input readonly="readonly" value="{var MainCom}" size="140" name="MainCom" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td style="background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Critical
+Infrastructure &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;
+&nbsp;</big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes
+since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;&nbsp;</span></small></big><input readonly="readonly" maxlength="10" size="10" name="Infra" value="{var Infra}" /></td>
+</tr>
+<tr>
+<td colspan="5"><big><br />
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span> Water </big>&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;
+&nbsp;<span style="font-style: italic;">Outage
+Estimates</span> &nbsp;&nbsp;<input readonly="readonly" value="{var WaterOut}" maxlength="25" size="30" name="WaterOut" /> &nbsp;&nbsp;
+<span style="font-style: italic;">Potential
+for Contamination?</span> &nbsp;&nbsp;<input readonly="readonly" maxlength="4" size="4" name="Water" value="{var Water}" />
+</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: bottom;" colspan="5"><div align="left"><span style="color: rgb(153, 0, 0); font-style: italic;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Has a
+  boil before
+  use&nbsp;order been issued?</span>&nbsp; 
+  <input readonly="readonly" maxlength="4" size="4" name="Boil" value="{var Boil}" />
+&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; <span style="font-style: italic; color: rgb(153, 0, 0);">Has a
+  DO NOT
+  USE order been issued?</span>&nbsp;&nbsp;
+  <input readonly="readonly" maxlength="4" size="4" name="NoUse" value="{var NoUse}" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify;" colspan="5">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;Service &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;  &nbsp;Outage Estimate &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;   Location</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span> Waste
+  Water &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;<span style="color: rgb(153, 51, 0);">&nbsp;</span> &nbsp;&nbsp;  <input readonly="readonly" value="{var Out1}" maxlength="20" size="25" name="Out1" />
+&nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp;
+  <input readonly="readonly" value="{var LocA}" maxlength="65" size="70" name="LocA" /> 
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span> Storm
+  Water &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp;
+  <input readonly="readonly" value="{var Out2}" maxlength="20" size="25" name="Out2" />
+  &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;
+  <input readonly="readonly" value="{var LocB}" maxlength="65" size="70" name="LocB" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span> Solid Waste &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Out3}" maxlength="20" size="25" name="Out3" />
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+  <input readonly="readonly" value="{var LocC}" maxlength="65" size="70" name="LocC" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span> Electricity &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: rgb(153, 51, 0);">&nbsp;</span><span style="color: rgb(153, 51, 0);">&nbsp;</span><span style="color: rgb(153, 51, 0);">&nbsp;</span><span style="color: rgb(153, 51, 0);">&nbsp;</span><span style="color: rgb(153, 51, 0);">&nbsp;</span>  <input readonly="readonly" value="{var Out4}" maxlength="20" size="25" name="Out4" />
+&nbsp;
+&nbsp; &nbsp;
+ &nbsp; &nbsp;
+  <input readonly="readonly" value="{var LocD}" maxlength="65" size="70" name="LocD" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span> Natural Gas &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;
+  <input readonly="readonly" value="{var Out5}" maxlength="20" size="25" name="Out5" />
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+  <input readonly="readonly" value="{var LocE}" maxlength="65" size="70" name="LocE" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span> Internet &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;  <span style="color: rgb(153, 51, 0);">&nbsp;</span>&nbsp;
+  <input readonly="readonly" value="{var LocF}" maxlength="65" size="70" name="LocF" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> <span style="color: rgb(153, 51, 0);">&nbsp;</span>Is
+    the Fuel Pipeline
+    Compromised?&nbsp;    <input readonly="readonly" maxlength="4" size="4" name="Fuel" value="{var Fuel}" />
+    <br />
+    <br />
+&nbsp; Where?<br />
+&nbsp;&nbsp;
+  <input readonly="readonly" value="{var Where}" maxlength="80" size="90" name="Where" />
+</div></td>
+</tr>
+<tr>
+<td style="background-color: white;" colspan="5">&nbsp;
+&nbsp; &nbsp; &nbsp; Property Damage Estimates &nbsp;
+&nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp;# Destroyed
+&nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; # Extensive Damage &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp;   Estimated Loss
+Amounts</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"> &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Public Buildings &nbsp;
+&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp;&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Des1}" maxlength="6" size="6" name="Des1" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var Ext1}" maxlength="6" size="6" name="Ext1" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input readonly="readonly" value="{var Loss1}" maxlength="20" size="25" name="Loss1" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"> &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Single Families &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp; &nbsp; &nbsp;
+  <input readonly="readonly" value="{var Des2}" maxlength="6" size="6" name="Des2" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp;   &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;
+  <input readonly="readonly" value="{var Ext2}" maxlength="6" size="6" name="Ext2" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input readonly="readonly" value="{var Loss2}" maxlength="20" size="25" name="Loss2" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"> &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Multi Family &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;
+&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Des3}" maxlength="6" size="6" name="Des3" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;  
+<input readonly="readonly" value="{var Ext3}" maxlength="6" size="6" name="Ext3" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var Loss3}" maxlength="20" size="25" name="Loss3" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"> &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Commercial &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+ &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp;   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+ <input readonly="readonly" value="{var Des4}" maxlength="6" size="6" name="Des4" />
+&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+  <input readonly="readonly" value="{var Ext4}" maxlength="6" size="6" name="Ext4" />
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var Loss4}" maxlength="20" size="25" name="Loss4" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"> &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Schools &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;  &nbsp;&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Des5}" maxlength="6" size="6" name="Des5" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;  &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+<input readonly="readonly" value="{var Ext5}" maxlength="6" size="6" name="Ext5" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input readonly="readonly" value="{var Loss5}" maxlength="20" size="25" name="Loss5" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"> &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Day Cares &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp; &nbsp;
+&nbsp;
+&nbsp;&nbsp;  <input readonly="readonly" value="{var Des6}" maxlength="6" size="6" name="Des6" />
+&nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;
+&nbsp; &nbsp;  &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;
+  <input readonly="readonly" value="{var Ext6}" maxlength="6" size="6" name="Ext6" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input readonly="readonly" value="{var Loss6}" maxlength="20" size="25" name="Loss6" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><span style="color: rgb(153, 51, 0);">Comments</span>
+<br />
+&nbsp;<input readonly="readonly" value="{var PropCom}" size="140" name="PropCom" maxlength="130" /></td>
+</tr>
+<tr>
+<td style="background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Logistics / Finance
+&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;</big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;&nbsp;</span></small></big>
+<input readonly="readonly" maxlength="10" size="10" name="Logs" value="{var Logs}" /></td>
+</tr>
+<tr>
+<td style="text-align: center; background-color: white;" colspan="5"><br />
+Outstanding Resources Requested</td>
+</tr>
+<tr>
+<td colspan="5"> 
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> Resource / ID &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;Location
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;   &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;    &nbsp;&nbsp; &nbsp;&nbsp; Date/Time Requested &nbsp; &nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp;  
+&nbsp;Cost</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"> <div align="left">
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var ID1}" maxlength="10" size="12" name="ID1" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input readonly="readonly" value="{var Log1}" maxlength="60" size="65" name="Log1" />
+    &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var LogT1}" maxlength="24" size="26" name="LogT1" />
+&nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;  
+<input readonly="readonly" value="{var LogC1}" maxlength="6" size="6" name="LogC1" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var ID2}" maxlength="10" size="12" name="ID2" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input readonly="readonly" value="{var Log2}" maxlength="60" size="65" name="Log2" />
+    &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var LogT2}" maxlength="24" size="26" name="LogT2" />
+&nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var LogC2}" maxlength="6" size="6" name="LogC2" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var ID3}" maxlength="10" size="12" name="ID3" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input readonly="readonly" value="{var Log3}" maxlength="60" size="65" name="Log3" />
+    &nbsp;
+&nbsp;&nbsp;  &nbsp;
+  <input readonly="readonly" value="{var LogT3}" maxlength="24" size="26" name="LogT3" />
+&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;  <input readonly="readonly" value="{var LogC3}" maxlength="6" size="6" name="LogC3" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Comments <br />
+  </span>
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span>
+<input readonly="readonly" value="{var LogCom}" size="140" name="LogCom" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5"><big><big><big><big><big><span style="font-size: 14px;">&nbsp; &nbsp;</span>
+            <input name="printPageButton" id="printPageButton" class="BtnFormat1" enctype="multipart/form-data" onclick="javascript:window.print()" value=" Print " style="color: rgb(0, 0, 128);" type="button" />
+</big></big></big><big><big> </big></big></big></big><big><big>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;<small><small> &nbsp; <span style="color: rgb(0, 102, 0);">Express Sender</span>&nbsp;</small></small></big></big><big><big><small><small>
+&nbsp;
+<input readonly="readonly" maxlength="16" size="16" name="MsgSender" value="{var MsgSender}" />
+</small></small>&nbsp; &nbsp;
+&nbsp; &nbsp;</big></big></td>
+</tr>
+</tbody>
+</table>
+<br />
+<small>&nbsp;</small></td>
+</tr>
+</tbody>
+</table>
+</form>
+</body></html>

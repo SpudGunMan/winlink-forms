@@ -1,0 +1,842 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title>SitRep King Cnty WA</title>
+
+<style type="text/css">
+body, td, th {
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+}
+.zentriert {
+text-align: center;
+font-size: 12px;
+}
+input, select {
+padding: 1px;
+-moz-border-radius-topleft: 2px;
+-moz-border-radius-topright: 2px;
+-moz-border-radius-bottomright: 2px;
+-moz-border-radius-bottomleft: 2px;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+text-align: left;
+font-weight: normal;
+font-style: normal;
+}
+textarea {
+padding: 1px;
+-moz-border-radius-topleft: 2px;
+-moz-border-radius-topright: 2px;
+-moz-border-radius-bottomright: 2px;
+-moz-border-radius-bottomleft: 2px;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 12px;
+font-weight: normal;
+font-style: normal;
+}
+.rechtsbuendig {
+text-align: right;
+font-size: 12px;
+}
+.SubmitBtn {
+text-align: right;
+font-size: 12px;
+}
+.version {
+color: #666666;
+position: relative;
+left: 0px;
+top: 3px;
+font-size: 12px;
+}
+</style>
+<script>
+function AutoGrowTextArea(textField)
+{
+if (textField.clientHeight < textField.scrollHeight)
+{
+textField.style.height = textField.scrollHeight + "px";
+if (textField.clientHeight < textField.scrollHeight)
+{
+textField.style.height = (textField.scrollHeight * 2 - textField.clientHeight) + "px";
+}
+}
+}
+function Countthelines(f) { var text1 = f
+var text2 = text1.replace(/\s+$/,"");
+var split2 = text2.split("\n"); var mytotal = split2.length * 17;
+if (mytotal < 150) {
+mytotal = 150;
+}
+var tstr = mytotal.toString();
+return tstr;
+}
+function newfix(f){
+var ThisText = document.getElementById(f).value;
+var makeit = Countthelines(ThisText);
+document.getElementById(f).style.height = makeit+"px"; }
+function Fixarea() {
+newfix("msg");
+newfix("reply");
+AutoGrowTextArea(document.getElementById("msg"));
+AutoGrowTextArea(document.getElementById("reply"));
+}
+function RWS(str){
+var text2 = str.replace(/\s+$/,"");
+return text2.trim();
+}
+</script>
+</head>
+<body>
+<form action="http://{FormServer}:{FormPort}" enctype="multipart/form-data" id="SitRep" method="post" onsubmit="return confirm('To complete your form submission, click OK and close the open browser window. You will return to the new message window so you can post your message to the outbox');" pbzloc="0" style="font-family: Arial Black;">
+<table style="height: 816px; width: 1071px;" align="center" border="0">
+<tbody>
+<tr>
+<td pbzloc="1">
+<table style="font-size: 14px; width: 797px; height: 3447px;" border="3" bordercolor="#999999" cellpadding="3" cellspacing="3">
+<tbody>
+<tr>
+<td style="vertical-align: top; text-align: center; background-color: rgb(153, 255, 255);" colspan="5"><small><b><big>&nbsp;<big>SITUATION
+REPORT</big></big></b><span style="font-size: 14px;"><big style="font-weight: bold;"><big>&nbsp;&nbsp;&nbsp;</big></big></span></small>&nbsp;<big>&nbsp;</big><small>Vers 4
+<br />
+&nbsp;&nbsp; King
+County Washington &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;</small></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: bottom; background-color: white;" colspan="5">&nbsp; &nbsp; &nbsp; &nbsp; <small>Send
+to King County Emergency Coordination Center&nbsp; -
+&nbsp;ecc.kc@kingcounty.gov&nbsp; &nbsp;or &nbsp;
+k7ecc@winlink.org</small></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Reporting Jurisdiction&nbsp;
+      <input maxlength="100" name="RepJur" size="110" />
+&nbsp;</div></td>
+</tr>
+<tr>
+<td style="vertical-align: middle; text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Date/Time 
+      <input title="You may overwrite if needed" maxlength="24" name="DateTime" size="24" value="{DateTime}" />
+    &nbsp;&nbsp;<span style="color: rgb(204, 0, 0);">Report Type</span>&nbsp;
+      <select name="RepType" size="2">
+        <option selected="selected">SITUATION</option>
+        <option>FLASH</option>
+      </select>
+&nbsp;State Mission #&nbsp;
+  <input maxlength="35" name="StateNum" size="40" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Operational Period&nbsp;&nbsp;
+      <input maxlength="40" name="OpPer" size="45" />
+&nbsp; Incident Type &nbsp;
+  <input maxlength="40" name="IncType" size="45" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Contact Name&nbsp;
+      <input maxlength="30" name="ConName" size="35" type="text" />
+&nbsp;Phone
+  <input maxlength="30" name="ConPhone" size="35" type="text" />
+  <br />
+&nbsp; <br />
+  <span style="color: rgb(153, 51, 0);">&nbsp;</span> Email&nbsp;
+  <input maxlength="30" name="ConEmail" size="35" type="text" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: middle;">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;
+<div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> EOC Hours&nbsp;
+    <input maxlength="35" name="EocHrs" size="40" type="text" />
+  &nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp; Emergency Proclamation
+  <select name="EmerProc" size="2">
+    <option selected="selected">NO</option>
+    <option>YES</option>
+  </select>
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;<br />
+&nbsp;<span style="color: black;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Current Situation</span></span><br />
+  <textarea rows="1" cols="120" name="CurSit" id="CurSit"oonkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+  <br />
+</div></td>
+</tr>
+<tr pbzloc="9">
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Government / Mutual Aid Requests</big>
+<span style="font-style: italic;">&nbsp;&nbsp;
+<span style="color: rgb(0, 102, 0);">Changes
+since last report?</span></span>&nbsp;
+<select name="GovChange" pbzloc="7" size="2"><option selected="selected" value="Initial">Initial</option><option value="NO">NO</option><option value="YES">YES</option></select>
+</td>
+</tr>
+<tr>
+<td colspan="5" pbzloc="10" style="vertical-align: middle; text-align: center;"><div align="left"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Government
+  Operational?&nbsp;
+  <select name="GovOp" size="2">
+    <option selected="selected">Unk</option>
+    <option>YES</option>
+    <option>NO</option>
+  </select>
+&nbsp; By Whom?&nbsp;
+  <input maxlength="35" name="ByWhom" size="40" type="text" />
+&nbsp;
+  <br />
+&nbsp; <br />
+&nbsp; Mutual Aid
+  Requested?&nbsp;
+  <select name="GovMut" size="2">
+    <option selected="selected">NO</option>
+    <option>YES</option>
+  </select>
+&nbsp; To Whom?
+  <input maxlength="35" name="ToWhom" size="40" type="text" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;</div></td>
+</tr>
+<tr pbzloc="9">
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> &nbsp;Weather
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; </big>&nbsp;<span style="font-style: italic; color: rgb(0, 102, 0);">Changes
+since last report?</span>&nbsp;
+<select name="WXC" pbzloc="7" size="2"><option selected="selected" value="Initial">Initial</option><option value="NO">NO</option><option value="YES">YES</option></select>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"><br />
+        <span style="color: black;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Current Situation</span></span><br />
+        <textarea rows="1" cols="120" name="CurWX" id="CurWX" onkeyup="AutoGrowTextArea(this)" onchange="this.value=RWS(this.value)"></textarea>
+</div></td>
+</tr>
+<tr>
+<td style="width: 50%; vertical-align: bottom; text-align: center; background-color: rgb(255, 255, 204);" colspan="5"><big pbzloc="7">Communications
+&nbsp; <small>&nbsp;<span style="font-style: italic; color: rgb(0, 102, 0);">Changes
+since last report?</span></small>
+<select name="Comm" size="2"><option selected="selected" value="Initial">Initial</option><option value="NO">NO</option><option value="YES">YES</option></select>
+</big><big>&nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp; Media &nbsp; &nbsp;<small style="font-style: italic; color: rgb(0, 102, 0);">Changes
+since last report<span style="font-style: italic;">?</span></small>&nbsp;
+<select name="Media" pbzloc="5" size="2"><option selected="selected" value="Initial">Initial</option><option value="NO">NO</option><option value="YES">YES</option></select>
+</big></td>
+</tr>
+<tr>
+<td colspan="5" style="text-align: center; background-color: white;"><span style="color: black;"><br />
+</span>&nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; <span style="color: rgb(0, 102, 0);"><span style="color: black;">&nbsp;Frequency
+or #</span>
+&nbsp;</span>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;<span style="color: rgb(0, 102, 0);"> <span style="color: black;">PIO Contact</span> &nbsp; </span>&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; </td>
+</tr>
+<tr>
+<td colspan="5" style="width: 50%; vertical-align: top; text-align: justify;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> 800
+Megahertz &nbsp;&nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;<input maxlength="20" name="Freq1" size="25" />
+&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp; &nbsp; Media Staging Area
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; <input maxlength="40" name="PIO1" size="45" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: justify;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> VHF/UHF
+&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; <input maxlength="20" name="Freq2" size="25" /> &nbsp;
+&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp; Social Media &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; <input maxlength="40" name="PIO2" size="45" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: justify;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Amateur
+Radio&nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;<input maxlength="20" name="Freq3" size="25" />
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+&nbsp; Press Release
+Schedule &nbsp; &nbsp; <input maxlength="40" name="PIO3" size="45" /></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: justify;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Satellite
+Phone&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp;<input maxlength="20" name="Freq4" size="25" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;Press Release
+Schedule &nbsp; &nbsp; &nbsp;<input maxlength="40" name="PIO4" size="45" /></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);">&nbsp;</span> Fire/Medical
+&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp;<span style="color: rgb(0, 102, 0); font-style: italic;">C</span></big><big style="color: rgb(0, 102, 0);" pbzloc="10"><small style="font-style: italic;">hanges
+since last report<span style="font-style: italic;">?</span></small></big><big>&nbsp;
+<select name="Fire" pbzloc="8" size="2"><option selected="selected" value="Initial">Initial</option><option value="NO">NO</option><option value="YES">YES</option></select>
+</big></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Current
+  Objectives &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;
+&nbsp;&nbsp;
+  <input maxlength="100" name="Fire1" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Resources
+  Needed &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <input maxlength="100" name="Fire2" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Field
+  Hospital Locations&nbsp;  <input maxlength="100" name="Fire3" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="width: 35%; vertical-align: top; text-align: justify; background-color: white;"><div align="left"><span style="color: black;"><span style="color: rgb(153, 51, 0);">&nbsp;</span> Estimated Casualities</span><span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  <span style="color: black;">Location&nbsp;</span></span></div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span> &nbsp;Injuries&nbsp;&nbsp;&nbsp;
+  <input maxlength="6" name="Cas1" size="6" />
+&nbsp;&nbsp;<span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span><span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span>&nbsp;
+  <input maxlength="100" name="Loc1" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><span style="color: rgb(204, 0, 0);"><br />
+      <span style="color: rgb(153, 51, 0);">&nbsp;</span> Fatalities</span>&nbsp;&nbsp;    <input maxlength="6" name="Cas2" size="6" />
+      &nbsp;&nbsp;<span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span><span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span>&nbsp;
+<input maxlength="100" name="Loc2" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span> &nbsp;Trapped&nbsp;&nbsp;
+  <input maxlength="6" name="Cas3" size="6" />
+  &nbsp;&nbsp;<span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span><span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span>&nbsp;  <input maxlength="100" name="Loc3" size="110" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);">&nbsp;</span> &nbsp;Missing&nbsp;&nbsp;
+  <input maxlength="6" name="Cas4" size="6" />
+  &nbsp;&nbsp;<span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span><span style="color: rgb(0, 102, 0);"> &nbsp; &nbsp; &nbsp; &nbsp; <span style="color: black;"></span></span>&nbsp;  <input maxlength="100" name="Loc4" size="110" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: center;" colspan="5"><span style="color: rgb(153, 51, 0);"><span style="color: rgb(153, 51, 0);">&nbsp;</span> &nbsp;
+&nbsp; &nbsp;<span style="color: black;">
+&nbsp; <br />
+&nbsp;Comments&nbsp;</span></span> &nbsp;<input maxlength="130" name="FireCom" size="140" /></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Police&nbsp;
+&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp; &nbsp; </big><big style="color: rgb(0, 102, 0);" pbzloc="6"><small style="font-style: italic;">Changes
+since last report<span style="font-style: italic;">?</span></small></big><big>&nbsp;
+<select name="Police" pbzloc="4" size="2"><option selected="selected" value="Initial">Initial</option><option value="NO">NO</option><option value="YES">YES</option></select>
+&nbsp; &nbsp;</big></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>HazMat
+  Response&nbsp;  <input maxlength="110" name="PD1" size="120" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: top; text-align: center;"><div align="left"><br />
+      <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Current
+  Objectives &nbsp;
+  <input maxlength="110" name="PD2" size="120" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"><span style="color: black;"><br />
+        <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>&nbsp;Comments </span>&nbsp;</span>      <input size="140" name="PD3" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5" style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);"><big><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Planning&nbsp;
+</big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;
+<select name="Plan" pbzloc="14" size="2"><option selected="selected">Initial</option><option>NO</option><option>YES</option></select>
+</span></small></big></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;">Action</td>
+<td style="text-align: center; vertical-align: top;" colspan="3">Time</td>
+<td style="text-align: center; vertical-align: top;">Call
+Number</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input maxlength="75" size="80" name="Act1" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input maxlength="13" size="15" name="Time1" /></td>
+<td style="text-align: center; vertical-align: top;"><input maxlength="30" size="35" name="Call1" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input maxlength="75" size="80" name="Act2" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input maxlength="13" size="15" name="Time2" /></td>
+<td style="text-align: center; vertical-align: top;"><input maxlength="30" size="35" name="Call2" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input maxlength="75" size="80" name="Act3" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input maxlength="13" size="15" name="Time3" /></td>
+<td style="text-align: center; vertical-align: top;"><input maxlength="30" size="35" name="Call3" /></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;"><input maxlength="75" size="80" name="Act4" /></td>
+<td style="text-align: center; vertical-align: top;" colspan="3"><input maxlength="13" size="15" name="Time4" /></td>
+<td style="text-align: center; vertical-align: top;"><input maxlength="30" size="35" name="Call4" /></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Mass
+Care &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;</big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;
+<select size="2" name="Mass"><option selected="selected">Initial</option><option>NO</option><option>YES</option></select>
+</span></small></big></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: justify;" colspan="5"><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span># of Shelters (overnight)&nbsp; <input maxlength="6" size="6" name="Shelt1" />&nbsp;&nbsp;
+Staff &nbsp;<input maxlength="6" size="6" name="Staff1" />&nbsp; Occupants &nbsp;<input maxlength="6" size="6" name="Occ1" />&nbsp;
+&nbsp;Pets <input maxlength="6" size="6" name="Pets1" />&nbsp; Generator?&nbsp;
+<select size="2" name="Gen1"><option selected="selected">UNK</option><option>NO</option><option>YES</option></select>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Address 
+      <input maxlength="70" size="80" name="Add1" />
+    &nbsp; <span style="color: rgb(153, 51, 0);"><span style="color: black;">Capacity</span></span>
+&nbsp;  
+  <input maxlength="6" size="6" name="Cap1" />
+</div></td>
+</tr>
+<tr>
+<td colspan="5"><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span># of Shelters
+(day)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <input maxlength="6" size="6" name="Shelt2" />&nbsp;&nbsp;
+Staff &nbsp;<input maxlength="6" size="6" name="Staff2" />&nbsp;&nbsp; Occupants &nbsp;<input maxlength="6" size="6" name="Occ2" />&nbsp;
+&nbsp;Pets <input maxlength="6" size="6" name="Pets2" />&nbsp; Generator?&nbsp;
+<select size="2" name="Gen2"><option selected="selected">UNK</option><option>NO</option><option>YES</option></select>
+</td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Address 
+      <input maxlength="70" size="80" name="Add2" />
+&nbsp; <span style="color: rgb(153, 51, 0);"><span style="color: black;">Capacity</span>
+  </span>&nbsp;
+  <input maxlength="6" size="6" name="Cap2" /> 
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Community
+  Points of
+  Distribution (CPODS)&nbsp;#&nbsp;  <input maxlength="6" size="6" name="CPODS" />
+&nbsp;Hours
+  Operating
+  <input maxlength="20" size="25" name="Hours" />
+&nbsp; Generator?
+  <select size="2" name="Gen3">
+    <option selected="selected">UNK</option>
+    <option>NO</option>
+    <option>YES</option>
+  </select>
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><br />
+    <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Address 
+      <input maxlength="70" size="80" name="Add3" />
+&nbsp; <span style="color: rgb(153, 51, 0);"><span style="color: black;">Capacity</span>
+  </span>&nbsp;
+  <input maxlength="6" size="6" name="Cap3" />
+&nbsp;</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: black;"><br />
+      <span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Comments<br />
+  </span>&nbsp;&nbsp;
+  <input size="140" name="MassCom" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: justify; background-color: rgb(255, 255, 204);" colspan="5"><big><span style="color: rgb(153, 51, 0);"><span style="color: black;">&nbsp;</span></span>Maintenance</big><big>&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; </big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;
+<select name="Main" pbzloc="14" size="2"><option selected="selected">Initial</option><option>NO</option><option>YES</option></select>
+</span></small></big></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: middle;" colspan="5">&nbsp;
+  <div align="left">Roads
+  Closed <br />
+  <input maxlength="30" size="35" name="Road1" />
+&nbsp; &nbsp;
+  <input maxlength="30" size="35" name="Road2" />
+&nbsp; 
+  <input maxlength="30" size="35" name="Road3" />
+&nbsp; <br />
+  <br />
+  <input maxlength="30" size="35" name="Road4" />
+&nbsp;&nbsp;&nbsp;
+  <input maxlength="30" size="35" name="Road5" />
+&nbsp;&nbsp;  <input maxlength="30" size="35" name="Road6" />
+&nbsp; <br />
+  <br />
+  <input maxlength="30" size="35" name="Road7" />
+&nbsp; &nbsp;
+  <input maxlength="30" size="35" name="Road8" />
+&nbsp;&nbsp;  <input maxlength="30" size="35" name="Road9" />
+&nbsp;&nbsp;<br />
+  <br />
+  </div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left">Debris
+  Collection Sites
+      <br />
+      <input maxlength="30" size="35" name="Deb1" />
+&nbsp;&nbsp;      <input maxlength="30" size="35" name="Deb2" />
+    &nbsp;&nbsp; &nbsp;
+      <input maxlength="30" size="35" name="Deb3" />
+      <br />
+      <br />
+      <input maxlength="30" size="35" name="Deb4" />
+&nbsp; &nbsp;
+  <input maxlength="30" size="35" name="Deb5" />
+&nbsp;
+&nbsp;&nbsp;
+  <input maxlength="30" size="35" name="Deb6" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><span style="color: rgb(153, 51, 0);"><span style="color: black;"><br />
+Comments</span>&nbsp;</span>&nbsp;
+<input size="140" name="MainCom" maxlength="130" /></td>
+</tr>
+<tr>
+<td style="background-color: rgb(255, 255, 204);" colspan="5"><big>Critical
+Infrastructure &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;
+&nbsp;</big><big><small style="font-style: italic;"><span style="color: rgb(0, 102, 0);">Changes
+since last report</span><span style="font-style: italic;"><span style="color: rgb(0, 102, 0);">?</span>&nbsp;
+<select name="Infra" pbzloc="14" size="2"><option selected="selected">Initial</option><option>NO</option><option>YES</option></select>
+</span></small></big></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><big>Water
+</big>&nbsp;<span style="font-style: italic;">Outage
+Estimates</span>&nbsp;<input maxlength="25" size="30" name="WaterOut" />&nbsp;&nbsp;<span style="font-style: italic;">
+Potential for Contamination?</span> &nbsp;
+<select size="2" name="Water"><option selected="selected">UNK</option><option>NO</option><option>YES</option></select>
+</td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: bottom;" colspan="5"><span style="font-style: italic; color: rgb(153, 0, 0);">Has a
+boil before
+use&nbsp;order been issued?</span> &nbsp;
+<select size="2" name="Boil"><option selected="selected">UNK</option><option>NO</option><option>YES</option></select>
+&nbsp;&nbsp; <span style="color: rgb(153, 0, 0); font-style: italic;">Has a
+DO NOT
+USE order been issued?</span>&nbsp;
+<select size="2" name="NoUse"><option selected="selected">UNK</option><option>NO</option><option>YES</option></select>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: justify;" colspan="5">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; <br />
+&nbsp;
+&nbsp; &nbsp; Service &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;
+&nbsp;Outage Estimate &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; Location</td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: center;" colspan="5"><div align="left">&nbsp; Waste
+  Water &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+  <input maxlength="20" size="25" name="Out1" />
+&nbsp;
+&nbsp; &nbsp;
+  <input maxlength="60" size="75" name="LocA" /> 
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: top; text-align: center;" colspan="5"><div align="left">&nbsp; Storm
+  Water &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+  <input maxlength="20" size="25" name="Out2" />
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;
+<input maxlength="60" size="75" name="LocB" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Solid Waste &nbsp;
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;
+  <input maxlength="20" size="25" name="Out3" />
+&nbsp;&nbsp;&nbsp; &nbsp;
+  <input maxlength="60" size="75" name="LocC" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Electricity &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+<input maxlength="20" size="25" name="Out4" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="60" size="75" name="LocD" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Natural Gas &nbsp;
+&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;
+  <input maxlength="20" size="25" name="Out5" />
+&nbsp;&nbsp; &nbsp;&nbsp;
+  <input maxlength="60" size="75" name="LocE" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Internet &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;  
+<input maxlength="20" size="25" name="Out6" />
+&nbsp;&nbsp;&nbsp;&nbsp; 
+<input maxlength="60" size="75" name="LocF" />
+</div></td>
+</tr>
+<tr>
+<td style="vertical-align: bottom; text-align: center;" colspan="5">&nbsp;  <div align="left">Is
+    the Fuel Pipeline
+    Compromised?
+      <select size="2" name="Fuel">
+            <option selected="selected">UNK</option>
+            <option>NO</option>
+            <option>YES</option>
+        </select>
+        <br />
+        <br />
+&nbsp; Where? <br />
+&nbsp;
+    <input maxlength="80" size="90" name="Where" />
+  </div></td>
+</tr>
+<tr>
+<td style="background-color: white;" colspan="5">&nbsp;
+&nbsp; <div align="left"><br />
+&nbsp;  Property Damage Estimates &nbsp;
+&nbsp;
+&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;# Destroyed
+&nbsp; &nbsp; &nbsp;
+&nbsp;   # Extensive
+  Damage&nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; Estimated Loss
+  Amounts</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Public Buildings &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+  <input maxlength="6" size="6" name="Des1" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="6" size="6" name="Ext1" />
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="20" size="25" name="Loss1" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Single Families &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <input maxlength="6" size="6" name="Des2" />
+  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input maxlength="6" size="6" name="Ext2" />
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input maxlength="20" size="25" name="Loss2" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Multi Family &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp;
+  <input maxlength="6" size="6" name="Des3" />
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;  <input maxlength="6" size="6" name="Ext3" />
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input maxlength="20" size="25" name="Loss3" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Commercial &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   &nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+<input maxlength="6" size="6" name="Des4" />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;
+<input maxlength="6" size="6" name="Ext4" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+<input maxlength="20" size="25" name="Loss4" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Schools &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;   &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp; &nbsp;
+  <input maxlength="6" size="6" name="Des5" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input maxlength="6" size="6" name="Ext5" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input maxlength="20" size="25" name="Loss5" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"><div align="left">&nbsp; Day Cares &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;  <input maxlength="6" size="6" name="Des6" />
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp;
+  <input maxlength="6" size="6" name="Ext6" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<input maxlength="20" size="25" name="Loss6" />
+</div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><div align="left"><span style="color: black;"><br />
+  &nbsp; Comments</span> &nbsp;&nbsp;
+  <input size="120" name="PropCom" maxlength="130" />
+</div></td>
+</tr>
+<tr>
+<td style="background-color: rgb(255, 255, 204);" colspan="5"><div align="left"><big> &nbsp; Logistics / Finance
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; </big><big><small style="font-style: italic;">Changes since last report<span style="font-style: italic;">?&nbsp;
+  <select name="Logs" pbzloc="14" size="2">
+    <option selected="selected">Initial</option>
+    <option>NO</option>
+    <option>YES</option>
+  </select>
+</span></small></big></div></td>
+</tr>
+<tr>
+<td style="text-align: center; background-color: white;" colspan="5">&nbsp;
+  <div align="left"><br />
+  Outstanding Resources Requested</div></td>
+</tr>
+<tr>
+<td colspan="5">&nbsp; &nbsp;
+  <div align="left">Resource/ID &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;Location
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;
+  Date/Time Requested &nbsp; &nbsp;&nbsp;
+&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cost</div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5"> 
+       &nbsp;
+       <div align="left">
+  <input maxlength="10" size="12" name="ID1" />
+&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="60" size="65" name="Log1" />
+&nbsp;&nbsp;
+&nbsp;&nbsp;  <input maxlength="24" size="26" name="LogT1" />
+&nbsp; &nbsp;
+&nbsp;&nbsp;&nbsp;  <input maxlength="6" size="6" name="LogC1" />
+       </div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5">
+       &nbsp;
+       <div align="left">
+  <input maxlength="10" size="12" name="ID2" />
+&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="60" size="65" name="Log2" />
+&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;  
+<input maxlength="24" size="26" name="LogT2" />
+&nbsp; &nbsp;
+&nbsp;&nbsp;  <input maxlength="6" size="6" name="LogC2" />
+       </div></td>
+</tr>
+<tr>
+<td style="text-align: center; vertical-align: top;" colspan="5">
+       &nbsp;
+       <div align="left">
+  <input maxlength="10" size="12" name="ID3" />
+&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="60" size="65" name="Log3" />
+&nbsp;&nbsp;&nbsp;
+&nbsp; &nbsp;
+  <input maxlength="24" size="26" name="LogT3" />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input maxlength="6" size="6" name="LogC3" />
+       </div></td>
+</tr>
+<tr>
+<td style="text-align: center;" colspan="5"><span style="color: black;"><br />
+ &nbsp; Comments </span>&nbsp;
+<input size="140" name="LogCom" maxlength="130" /></td>
+</tr>
+<tr>
+<td style="text-align: justify;" colspan="5"><small><input class="SubmitBtn" enctype="multipart/form-data" id="Submit" method="Post" name="Submit" size="8" style="height: 28px; width: 52px; color: green;" value="Submit" type="submit" /></small><small>&nbsp; </small><small><span style="color: rgb(128, 0, 0);"><span><span style="font-size: 12px;">&nbsp;
+</span></span></span></small><input class="BtnFormat2" value="Reset Form " name="ResetForm" style="color: rgb(204, 0, 0);" type="reset" /><small><span style="color: rgb(128, 0, 0);"><span><span style="font-size: 12px;">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;&nbsp;</span></span></span><span style="color: rgb(128, 0, 0);"><span style="font-size: 12px;"><span style="color: black;">&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp;
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span>&nbsp;
+Contact Scott NS7C for form info&nbsp;</span></span></small></td>
+</tr>
+</tbody>
+</table>
+<br />
+<small>&nbsp;</small></td>
+</tr>
+</tbody>
+</table>
+</form>
+</body></html>

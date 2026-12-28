@@ -1,0 +1,19 @@
+{
+  "id": "ragtime-forms",
+  "name": "Winlink-Forms",
+  "version": "0.4.7",
+  "api": 1,
+  "app": 61442,
+  "run": [
+    "python3",
+    "run.py"
+  ],
+  "start": "with_ragtime",
+  "uses": [
+    "broadcast",
+    "session",
+    "menu",
+    "tabs"
+  ],
+  "desk": "read"
+}

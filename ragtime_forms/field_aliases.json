@@ -1,0 +1,30 @@
+{
+  "Callsign": ["Call", "Callsign", "MsgSender"],
+  "DateTime": ["DateTime", "UDTGfld", "ActivityDateTime1"],
+  "DateTimeLocal": ["DateTimeLocal"],
+  "DateTimeUTC": ["DateTimeUTC"],
+  "Date": ["Date"],
+  "Time": ["Time"],
+  "Position": ["Position", "Grid", "GridSquare", "Locator"],
+  "Operator": ["Operator", "OperatorName"],
+  "RagtimeVersion": ["RagtimeVersion"],
+  "automatic": [
+    "Call",
+    "Callsign",
+    "MsgSender",
+    "Position",
+    "Grid",
+    "GridSquare",
+    "Locator",
+    "DateTime",
+    "DateTimeLocal",
+    "DateTimeUTC",
+    "UDTGfld",
+    "ActivityDateTime1",
+    "Date",
+    "Time",
+    "RagtimeVersion",
+    "Operator",
+    "OperatorName"
+  ]
+}
